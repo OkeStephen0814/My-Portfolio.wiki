@@ -1,4 +1,4 @@
-What is Google Docs?
+# What is Google Docs?
 Google Docs is a cloud-based word-processing application developed by Google that allows users to create, edit, and store documents online, making collaboration and document sharing smooth.
 
 # What is the Google Docs Toolbar? 
@@ -9,7 +9,7 @@ Here are some methods to access the toolbar:
 1. Press "Ctrl + Shift + F" to get the toolbar.
 1. Press the arrow facing down in the top right corner of the action bar
 
-Basic Formatting Options
+# Basic Formatting Options
 Here's a summary of the basic formatting options in the Google Docs Toolbar, including features such as bold, italic, underline, text color, and highlight:
 1. **Bold:** The _**"B"**_ icon in the toolbar or use the keyboard shortcut _**"Ctrl + B"**_.
 > Usage: Select the text you want to bold and click the _**"B"**_ icon in the toolbar, or use the keyboard shortcut _**"Ctrl + B"**_. This makes the text bolder and thicker. 
@@ -17,8 +17,8 @@ Here's a summary of the basic formatting options in the Google Docs Toolbar, inc
 > Usage: Select the text you want to italicize and click the _**"I"**_ icon in the toolbar, or use the keyboard shortcut _**"Ctrl + I"**_. This slants the text.
 3. **Underline:** The _**"U"**_ icon in the toolbar or use the keyboard shortcut _**"Ctrl + U"**_.
 > Usage: Select the text you want to underline and click the _**"U"**_ icon in the toolbar, or use the keyboard shortcut _**"Ctrl + U"**_. This adds a line under the text.
-4. Text Color: The "A"  icon in the toolbar. 
-> Usage: Select the text you want to change the color of and click the "A"  icon in the toolbar. This changes the text color.
+4. Text Color: The "A" icon in the toolbar. 
+> Usage: Select the text you want to change the color of and click the "A" icon in the toolbar. This changes the text color.
 5. Highlight: The highlighter icon looks like a marker in the toolbar. 
 > Usage: Select the text you want to highlight, click the highlighter icon, and choose the color. This adds a background color to the selected text.
 
@@ -27,18 +27,18 @@ The toolbar's line & paragraph spacing icon displays lines and arrows indicating
 
 ### Line Spacing
 > Usage: 
-1. Highlight the paragraphs you want to modify or place the cursor anywhere in the paragraph.
-2. Click on the "line & paragraph spacing icon"in the toolbar and choose your preferred option from the drop-down menu.
-3. Options include: _****"Single,"****_ _**"1.15,"**_ _**"1.5,"**_ and _**"Double,"**_ or select _**Custom spacing**_,
+1. Highlight the paragraphs you want to modify, or place the cursor anywhere in the paragraph.
+2. Click on the "line & paragraph spacing icon in the toolbar and choose your preferred option from the drop-down menu.
+3. Options include: _****"Single,"****_ _**"1.15,"**_ _**"1.5,"**_ and _**"Double,"**_ or select _**Custom spacing**_.
 4. Select the desired spacing option and apply it to the highlighted paragraphs.
 
 ### Paragraph Spacing
 > Usage:
 1. Place the cursor where you want to adjust line spacing within a paragraph.
-2. Click on the "line & paragraph spacing"  icon in the toolbar.
+2. Click on the "line & paragraph spacing" icon in the toolbar.
 3. In the pop-up window, adjust the spacing before and after the paragraph, affecting the selected paragraph or the paragraph where the cursor is placed.
 
-Table Creation and Formatting
+# Table Creation and Formatting
 Here's a guide on how to create tables using the toolbar in Google Docs and cover basic table formatting options such as inserting additional rows and columns, merging cells, borders, and colors:
 
 ### Table Creation
@@ -78,7 +78,7 @@ Here's a guide on how to create tables using the toolbar in Google Docs and cove
 * **Table Alignment**
 > Usage
 1. Select the cell or highlight the entire table.
-1. Use the alignment options in the toolbar (left-align, center-align, right-align) to align the overall table.
+1. Use the alignment options in the toolbar (left-align, center-align, and right-align) to align the overall table.
 
 * **Cell Padding**
 > Usage
@@ -96,14 +96,14 @@ Here's a guide on how to create tables using the toolbar in Google Docs and cove
 1. Hover over the top or bottom border line of a row until the cursor becomes a double-sided arrow.
 1. Drag the borderline to adjust its height.
 
-Bullets and Numbering
+# Bullets and Numbering
 This is a guide on how to create bulleted and numbered lists using the toolbar in Google Docs
 ### Creating a Bulleted List
 The bulleted list is represented by three dots and three lines on the Google Doc toolbar.
 * **How to create a bulleted list**
 > Usage
 1. Place the cursor where you want your bulleted list.
-1. Click the "Bulleted List"  icon in the toolbar, and a bullet point will appear.
+1. Click the "Bulled List" icon in the toolbar, and a bullet point will appear.
 
 * **Indenting Bulleted list**
 > Usage
@@ -121,7 +121,7 @@ The numbered list is represented by numbers 1, 2, and 3 on the Google Doc toolba
 **How to create a Numbered list**
 > Usage
 1. Place the cursor where you want your bulleted list.
-1. Click the "Numbered List"  icon in the toolbar, and a number will appear.
+1. Click the "Numbered List" icon in the toolbar, and a number will appear.
 
 * **Indenting Numbered list**
 > Usage
@@ -173,19 +173,19 @@ The Decrease-Indent icon is represented by some lines of text and an arrow point
 1. Place your cursor at the beginning of the paragraph you want to indent.
 1. Click the "**_Decrease-indent_**" icon in the toolbar to move the paragraph to the left.
 
-Styles and Heading
+# Styles and Heading
 This is a guide on how to apply the different text styles and headings available in the toolbar in Google Docs
 ### Applying Styles and Headings
 > Usage
 1. Highlight the text to which you want to apply a specific style and heading.
-1. Click on the dropdown menu to reveal a list of available styles, including "Normal Text," "Title," "Subtitle,"  and the heading levels (H1 to H6).
+1. Click on the drop-down menu to reveal a list of available styles, including "Normal Text," "Title," "Subtitle," and the heading levels (H1 to H6).
 1. Choose the applicable style or heading from the menu
 
-Inserting and Formatting Images
+# Inserting and Formatting Images
 This is a guide on how to insert images using the toolbar in Google Docs and basic image formatting options like resizing and text wrapping
 ### Inserting Images
 > Usage
-1. Place your cursor on where you want to insert the image.
+1. Place your cursor where you want to insert the image.
 1. Click the "Insert Image" icon in the toolbar, represented by a square with mountains.
 1. In the drop-down menu, select where you want to upload the image from.
 1. Upload the image to your document.
@@ -195,7 +195,7 @@ This is a guide on how to insert images using the toolbar in Google Docs and bas
 > Usage
 1. Click on the image inserted to select it.
 1. Use the corners and side handles to resize the image.
-1. Alternatively, click on the image and go to the "Format" menu in the Toolbar, then choose "Image"  and select "Image Options"  to input specific width and height values manually.
+1. Alternatively, click on the image and go to the "Format" menu in the Toolbar, then choose "Image" and select "Image Options" to input specific width and height values manually.
 
 * **Text Wrapping**
 > Usage
@@ -213,7 +213,7 @@ This is a guide on how to insert hyperlinks and links to external websites or ot
 ### Inserting Hyperlinks
 > Usage
 1. Select the text you want to turn into a hyperlink.
-1. Click the **_Insert link_** icon in the toolbar and a dialog box will appear.
+1. Click the **_Insert link_** icon in the toolbar, and a dialog box will appear.
 1. If you are linking to an external document, enter the web address (URL) in the link field and click apply
 1. If you are linking to another document in Google Docs, search for the document in the dialog box and click apply
 
@@ -222,6 +222,20 @@ This is a guide on how to insert hyperlinks and links to external websites or ot
 1. Select the linked text,
 1. A menu will appear.
 1. Click the **_Edit link_** icon to change the URL or the **_Remove link_** icon to remove the link.
+
+# Collaborative Features
+Here's a brief overview of collaboration features accessible from the toolbar:
+### Comments:
+> Usage
+1. Click on the text or area in the document where you want to leave a comment.
+1. In the Toolbar, locate the "Comments" icon, often represented by a speech bubble
+1. Click the icon to add a comment. You can mention collaborators by typing "@" followed by their email addresses to notify them.
+
+### Suggestions:
+> Usage
+1. If you want to suggest changes without directly editing the document, you can use the "Suggesting" mode.
+1. Click on the Toolbar, select "Editing" mode, and switch to "Suggesting."
+1. Make changes to the document, and they will appear as suggestions rather than direct edits.
 
 
 
