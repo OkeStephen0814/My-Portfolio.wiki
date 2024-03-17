@@ -247,7 +247,6 @@ https://support.google.com/docs/answer/179738?hl=en&co=GENIE.Platform%3DDesktop#
 * **Superscript:** Ctrl + .
 * **Subscript:** Ctrl + , 
 * **Insert Link:** Ctrl + K
-* **Insert Image:** Ctrl + Alt + I
 * **Undo:** Ctrl + Z
 * **Redo:** Ctrl + Y
 * **Comment:** Ctrl + Alt + M
