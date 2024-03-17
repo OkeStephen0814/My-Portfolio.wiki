@@ -237,6 +237,26 @@ Here's a brief overview of collaboration features accessible from the toolbar:
 1. Click on the Toolbar, select "Editing" mode, and switch to "Suggesting."
 1. Make changes to the document, and they will appear as suggestions rather than direct edits.
 
+# keyboard shortcuts
+Here are some useful keyboard shortcuts related to the toolbar in Google Docs for quick navigation and action:
+https://support.google.com/docs/answer/179738?hl=en&co=GENIE.Platform%3DDesktop#zippy=%2Cpc-shortcuts%2Cchrome-os-shortcuts
+* **Bold:** Ctrl + B
+* **Italic:** Ctrl + I
+* **Underline:** Ctrl + U
+* **Strikethrough:** Alt + Shift + 5
+* **Superscript:** Ctrl + .
+* **Subscript:** Ctrl + , 
+* **Insert Link:** Ctrl + K
+* **Insert Image:** Ctrl + Alt + I
+* **Undo:** Ctrl + Z
+* **Redo:** Ctrl + Y
+* **Comment:** Ctrl + Alt + M
+* **Align Left:** Ctrl + Shift + L
+* **Align Center:** Ctrl + Shift + E
+* **Align Right:** Ctrl + Shift + R
+* **Toggle Bulleted List:** Ctrl + Shift + 8
+* **Toggle Numbered List:** Ctrl + Shift + 7
+* **Open Spell Check:** F7
 
 
 
