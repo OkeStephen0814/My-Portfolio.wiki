@@ -257,6 +257,29 @@ https://support.google.com/docs/answer/179738?hl=en&co=GENIE.Platform%3DDesktop#
 * **Numbered List:** Ctrl + Shift + 7
 * **Open Spell Check:** F7
 
+# Troubleshooting Tips
+Here are some common issues users may encounter with the toolbar in Google Docs and how to resolve them:
+### Missing Toolbar:
+> Usage
+* To resolve this, press the "Ctrl + Shift + F" keyboard shortcut to toggle the toolbar's visibility.
+
+### Toolbar Buttons Not Responding:
+> Usage
+* Try refreshing the page (F5 or Command + R) to see if it resolves the issue.
+* If the problem persists, try using Google Docs in a different web browser or clearing the browser cache and cookies.
+
+### Limited Functionality on Mobile Devices:
+> Usage
+* Users accessing Google Docs on mobile devices may encounter limited toolbar functionality compared to the desktop version.
+* Consider using the Google Docs mobile app for a more streamlined experience on smartphones and tablets.
+
+### Browser Extension Interference:
+> Usage
+* Try disabling browser extensions one by one to identify if any particular extension is causing the issue.
+* Alternatively, try accessing Google Docs in an incognito/private browsing window with all extensions disabled.
+
+
+
 
 
 
