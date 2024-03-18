@@ -253,8 +253,8 @@ https://support.google.com/docs/answer/179738?hl=en&co=GENIE.Platform%3DDesktop#
 * **Align Left:** Ctrl + Shift + L
 * **Align Center:** Ctrl + Shift + E
 * **Align Right:** Ctrl + Shift + R
-* **Toggle Bulleted List:** Ctrl + Shift + 8
-* **Toggle Numbered List:** Ctrl + Shift + 7
+* **Bulleted List:** Ctrl + Shift + 8
+* **Numbered List:** Ctrl + Shift + 7
 * **Open Spell Check:** F7
 
 
