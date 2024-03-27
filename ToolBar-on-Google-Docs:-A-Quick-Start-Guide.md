@@ -201,6 +201,8 @@ This is a guide on how to apply the different text styles and headings available
 
 # Inserting and Formatting Images
 This is a guide on how to insert images using the toolbar in Google Docs and basic image formatting options like resizing and text wrapping
+
+![Zight 2024-3-27 at 8 18 48 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/c3cae144-b802-45d4-bae5-0df6d559a432)
 ### Inserting Images
 > Usage
 1. Place your cursor where you want to insert the image.
