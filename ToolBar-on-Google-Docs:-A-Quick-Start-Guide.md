@@ -244,6 +244,9 @@ This is a guide on how to insert hyperlinks and links to external websites or ot
 # Collaborative Features
 Here's a brief overview of collaboration features accessible from the toolbar:
 ### Comments:
+
+![Zight 2024-3-27 at 2 11 34 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/20d6f8e5-3650-47f5-b076-045368e515d3)
+
 > Usage
 1. Click on the text or area in the document where you want to leave a comment.
 1. In the Toolbar, locate the "Comments" icon, often represented by a speech bubble
