@@ -154,6 +154,9 @@ The numbered list is represented by numbers 1, 2, and 3 on the Google Doc toolba
 
 # Text Alignment and Indentation
 This is a guide on how to align text using the toolbar in Google Docs and indentation options for paragraphs:
+
+![Zight 2024-3-27 at 10 20 20 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/7a2c856f-3d49-4e4a-8599-1d04267c2667)
+
 ### Text Alignment
 * **Left Alignment**
 
@@ -178,15 +181,17 @@ The right-align icon is represented by some lines of text aligned to the right
 
 ### Indentation Options for Paragraphs
 * **Increase Indent**
-
 The Increase-Indent icon is represented by some lines of text and an arrow pointing to the right
+
+![Zight 2024-3-27 at 10 26 25 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/8f6c405e-ecd2-49d2-985e-bf683a9278e7)
 > Usage
 1. Place your cursor at the beginning of the paragraph you want to indent.
 1. Click the "**_Increase-indent_**" icon in the toolbar to move the paragraph to the right.
 
 * **Decrease Indent**
-
 The Decrease-Indent icon is represented by some lines of text and an arrow pointing to the left
+
+![Zight 2024-3-27 at 10 33 20 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/b877b9b2-05ec-4731-8933-4500cd425a42)
 > Usage
 1. Place your cursor at the beginning of the paragraph you want to indent.
 1. Click the "**_Decrease-indent_**" icon in the toolbar to move the paragraph to the left.
