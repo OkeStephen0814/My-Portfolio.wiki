@@ -31,6 +31,8 @@ Here's a summary of the basic formatting options in the Google Docs Toolbar, inc
 # Paragraph and Line Spacing
 The toolbar's line & paragraph spacing icon displays lines and arrows indicating spacing. Alternatively, the line & paragraph spacing option is in the "Format" menu.
 
+![Zight 2024-3-27 at 1 08 35 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/46cb572c-4c25-465f-9531-1ebd5c84947c)
+
 ### Line Spacing
 > Usage: 
 1. Highlight the paragraphs you want to modify, or place the cursor anywhere in the paragraph.
