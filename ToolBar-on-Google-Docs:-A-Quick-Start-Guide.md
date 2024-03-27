@@ -225,6 +225,9 @@ This is a guide on how to insert images using the toolbar in Google Docs and bas
 
 # Linking and Hyperlinks
 This is a guide on how to insert hyperlinks and links to external websites or other documents.
+
+![Zight 2024-3-27 at 2 06 14 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/5b4f95be-bc20-445e-a2af-726be8225970)
+
 ### Inserting Hyperlinks
 > Usage
 1. Select the text you want to turn into a hyperlink.
