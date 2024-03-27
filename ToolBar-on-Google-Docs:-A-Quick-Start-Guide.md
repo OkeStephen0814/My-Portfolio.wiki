@@ -193,6 +193,8 @@ The Decrease-Indent icon is represented by some lines of text and an arrow point
 
 # Styles and Heading
 This is a guide on how to apply the different text styles and headings available in the toolbar in Google Docs
+
+![Zight 2024-3-27 at 9 43 08 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/feaeee0d-3867-41bd-8bb6-0555643ed1bf)
 ### Applying Styles and Headings
 > Usage
 1. Highlight the text to which you want to apply a specific style and heading.
