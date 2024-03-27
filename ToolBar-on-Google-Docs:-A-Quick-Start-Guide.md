@@ -108,6 +108,10 @@ Here's a guide on how to create tables using the toolbar in Google Docs and cove
 This is a guide on how to create bulleted and numbered lists using the toolbar in Google Docs
 ### Creating a Bulleted List
 The bulleted list is represented by three dots and three lines on the Google Doc toolbar.
+
+![Zight 2024-3-27 at 1 22 09 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/029eed82-6cad-440e-a74c-d06e1d89319e)
+
+
 * **How to create a bulleted list**
 > Usage
 1. Place the cursor where you want your bulleted list.
@@ -126,6 +130,9 @@ The bulleted list is represented by three dots and three lines on the Google Doc
 
 ### Creating a Numbered List
 The numbered list is represented by numbers 1, 2, and 3 on the Google Doc toolbar.
+
+![Zight 2024-3-27 at 1 36 12 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/b5af9860-2668-41ea-91af-9cf36e7f395b)
+
 **How to create a Numbered list**
 > Usage
 1. Place the cursor where you want your bulleted list.
