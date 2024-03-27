@@ -13,6 +13,10 @@ Here are some methods to access the toolbar:
 
 # Basic Formatting Options
 Here's a summary of the basic formatting options in the Google Docs Toolbar, including features such as bold, italic, underline, text color, and highlight:
+
+![Zight 2024-3-27 at 12 34 41 PM (1)](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/05d68c78-0107-4570-ae37-92c097b5a528)
+
+
 1. **Bold:** The _**"B"**_ icon in the toolbar or use the keyboard shortcut _**"Ctrl + B"**_.
 > Usage: Select the text you want to bold and click the _**"B"**_ icon in the toolbar, or use the keyboard shortcut _**"Ctrl + B"**_. This makes the text bolder and thicker. 
 2. **Italic:** The _**"I"**_ icon in the toolbar or use the keyboard shortcut _**"Ctrl + I"**_.
