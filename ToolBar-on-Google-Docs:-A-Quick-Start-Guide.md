@@ -1,6 +1,8 @@
 # What is Google Docs?
 Google Docs is a cloud-based word-processing application developed by Google that allows users to create, edit, and store documents online, making collaboration and document sharing smooth.
 
+![Zight 2024-3-27 at 12 34 41 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/e3e3c505-66d9-4ba9-80e4-d69ef0998058)
+
 # What is the Google Docs Toolbar? 
 The Google Docs Toolbar is a set of tools and options that appear at the top of the Google Docs interface. It provides quick access to various formatting and editing features to enhance the document creation and editing experience.
 
