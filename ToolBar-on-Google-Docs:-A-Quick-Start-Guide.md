@@ -8,8 +8,11 @@ The Google Docs Toolbar is a set of tools and options that appear at the top of 
 
 # How to Access the ToolBar
 Here are some methods to access the toolbar:
-1. Press "Ctrl + Shift + F" to get the toolbar.
+1. Press _**"Ctrl + Shift + F"**_ to get the toolbar.
 1. Press the arrow facing down in the top right corner of the action bar
+
+![Zight 2024-3-28 at 1 57 03 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/b9c8431a-6ee5-4833-88d1-205a8edba3d7)
+
 
 # Basic Formatting Options
 Here's a summary of the basic formatting options in the Google Docs Toolbar, including features such as bold, italic, underline, text color, and highlight:
@@ -23,10 +26,10 @@ Here's a summary of the basic formatting options in the Google Docs Toolbar, inc
 > Usage: Select the text you want to italicize and click the _**"I"**_ icon in the toolbar, or use the keyboard shortcut _**"Ctrl + I"**_. This slants the text.
 3. **Underline:** The _**"U"**_ icon in the toolbar or use the keyboard shortcut _**"Ctrl + U"**_.
 > Usage: Select the text you want to underline and click the _**"U"**_ icon in the toolbar, or use the keyboard shortcut _**"Ctrl + U"**_. This adds a line under the text.
-4. Text Color: The "A" icon in the toolbar. 
-> Usage: Select the text you want to change the color of and click the "A" icon in the toolbar. This changes the text color.
-5. Highlight: The highlighter icon looks like a marker in the toolbar. 
-> Usage: Select the text you want to highlight, click the highlighter icon, and choose the color. This adds a background color to the selected text.
+4. **Text Color:** The _**"A"**_ icon in the toolbar. 
+> Usage: Select the text you want to change the color of and click the _**"A"**_ icon in the toolbar. This changes the text color.
+5. **Highlight:** The highlight color icon looks like a marker in the toolbar. 
+> Usage: Select the text you want to highlight, click the _**"highlight color"**_ icon, and choose the color. This adds a background color to the selected text.
 
 # Paragraph and Line Spacing
 The toolbar's line & paragraph spacing icon displays lines and arrows indicating spacing. Alternatively, the line & paragraph spacing option is in the "Format" menu.
@@ -37,13 +40,13 @@ The toolbar's line & paragraph spacing icon displays lines and arrows indicating
 > Usage: 
 1. Highlight the paragraphs you want to modify, or place the cursor anywhere in the paragraph.
 2. Click on the "line & paragraph spacing icon in the toolbar and choose your preferred option from the drop-down menu.
-3. Options include: _****"Single,"****_ _**"1.15,"**_ _**"1.5,"**_ and _**"Double,"**_ or select _**Custom spacing**_.
+3. Options include: _****"Single,"****_ _**"1.15,"**_ _**"1.5,"**_ and _**"Double,"**_ or select _**"Custom spacing"**_.
 4. Select the desired spacing option and apply it to the highlighted paragraphs.
 
 ### Paragraph Spacing
 > Usage:
 1. Place the cursor where you want to adjust line spacing within a paragraph.
-2. Click on the "line & paragraph spacing" icon in the toolbar.
+2. Click on the _**"line & paragraph spacing"**_ icon in the toolbar.
 3. In the pop-up window, adjust the spacing before and after the paragraph, affecting the selected paragraph or the paragraph where the cursor is placed.
 
 # Table Creation and Formatting
@@ -62,40 +65,40 @@ Here's a guide on how to create tables using the toolbar in Google Docs and cove
 * **Inserting Additional Rows/Columns**
 > Usage
 1. Click inside a cell.
-1. Click “Format” on the toolbar, click the “Table” icon,
-1. In the pop-up window, click the "Table" icon.
-1. Select "Insert row above," "Insert row below," "Insert column left," or "Insert column right" as needed.
+1. Click _**“Format”**_ on the toolbar.
+1. In the pop-up window, click the _**"Table"**_ icon.
+1. Select _**"Insert row above," "Insert row below," "Insert column left,"**_ or _**"Insert column right"**_ as needed.
 
 * **Merging Cell**
 > Usage
 1. Highlight the cells you want to merge.
-1. Click “Format” on the toolbar, click the “Table” icon,
-1. In the pop-up window, click the "Table" icon.
+1. Click _**“Format”**_ on the toolbar.
+1. In the pop-up window, click the _**"Table"**_ icon.
 1. Select _**Merge cells**_.
 
 * **Borders**
 > Usage
 1. Highlight the borders you want to merge. 
-1. Click the “Border color” icon on the toolbar to add color to the highlighted border 
-1. Click the “Border width” icon to set the thickness of the highlighted border
-1. Click the “Border dash” icon to customize the look of the highlighted border
+1. Click the _**“Border color”**_ icon on the toolbar to add color to the highlighted border 
+1. Click the _**“Border width”**_ icon to set the thickness of the highlighted border
+1. Click the _**“Border dash”**_ icon to customize the look of the highlighted border
 
 * **Cell Background Color**
 > Usage
 1. Select the cell you want to color.
-1. Click the “Background color” icon on the toolbar, represented with a paint bucket
+1. Click the _**“Background color”**_ icon on the toolbar, represented with a paint bucket
 1. Select a color from the color palette and apply it to the selected cell as a background color
 
 * **Table Alignment**
 > Usage
 1. Select the cell or highlight the entire table.
-1. Use the alignment options in the toolbar (left-align, center-align, and right-align) to align the overall table.
+1. Use the alignment options in the toolbar _**(left-align, center-align, and right-align)**_ to align the overall table.
 
 * **Cell Padding**
 > Usage
 1. Click inside a cell,
-1. Click “Format” on the toolbar, click the “Table” icon, and select "Table Properties",
-1. Adjust the cell padding on the "table properties" window to control the space between the cell borders and cell contents
+1. Click _**“Format”**_ on the toolbar, click the _**“Table”**_ icon, and select _**"Table Properties"**_.
+1. Adjust the cell padding on the table properties window to control the space between the cell borders and cell contents
 
 * **Resize Columns**
 > Usage
@@ -118,7 +121,7 @@ The bulleted list is represented by three dots and three lines on the Google Doc
 * **How to create a bulleted list**
 > Usage
 1. Place the cursor where you want your bulleted list.
-1. Click the "Bulled List" icon in the toolbar, and a bullet point will appear.
+1. Click the _**"Bulled List"**_ icon in the toolbar, and a bullet point will appear.
 
 * **Indenting Bulleted list**
 > Usage
@@ -139,7 +142,7 @@ The numbered list is represented by numbers 1, 2, and 3 on the Google Doc toolba
 **How to create a Numbered list**
 > Usage
 1. Place the cursor where you want your bulleted list.
-1. Click the "Numbered List" icon in the toolbar, and a number will appear.
+1. Click the _**"Numbered List"**_ icon in the toolbar, and a number will appear.
 
 * **Indenting Numbered list**
 > Usage
@@ -203,7 +206,7 @@ This is a guide on how to apply the different text styles and headings available
 ### Applying Styles and Headings
 > Usage
 1. Highlight the text to which you want to apply a specific style and heading.
-1. Click on the drop-down menu to reveal a list of available styles, including "Normal Text," "Title," "Subtitle," and the heading levels (H1 to H6).
+1. Click on the drop-down menu to reveal a list of available styles, including _**"Normal Text," "Title," "Subtitle,"**_ and the heading levels _**(H1 to H6)**_.
 1. Choose the applicable style or heading from the menu
 
 # Inserting and Formatting Images
@@ -213,7 +216,7 @@ This is a guide on how to insert images using the toolbar in Google Docs and bas
 ### Inserting Images
 > Usage
 1. Place your cursor where you want to insert the image.
-1. Click the "Insert Image" icon in the toolbar, represented by a square with mountains.
+1. Click the _**"Insert Image"**_ icon in the toolbar, represented by a square with mountains.
 1. In the drop-down menu, select where you want to upload the image from.
 1. Upload the image to your document.
 
@@ -222,7 +225,7 @@ This is a guide on how to insert images using the toolbar in Google Docs and bas
 > Usage
 1. Click on the image inserted to select it.
 1. Use the corners and side handles to resize the image.
-1. Alternatively, click on the image and go to the "Format" menu in the Toolbar, then choose "Image" and select "Image Options" to input specific width and height values manually.
+1. Alternatively, click on the image and go to the _**"Format"**_ menu in the Toolbar, then choose _**"Image"**_ and select "Image Options" to input specific width and height values manually.
 
 * **Text Wrapping**
 > Usage
@@ -261,13 +264,13 @@ Here's a brief overview of collaboration features accessible from the toolbar:
 
 > Usage
 1. Click on the text or area in the document where you want to leave a comment.
-1. In the Toolbar, locate the "Comments" icon, often represented by a speech bubble
-1. Click the icon to add a comment. You can mention collaborators by typing "@" followed by their email addresses to notify them.
+1. In the Toolbar, locate the _**"Comments"**_ icon, often represented by a speech bubble
+1. Click the icon to add a comment. You can mention collaborators by typing _**"@"**_ followed by their email addresses to notify them.
 
 ### Suggestions:
 > Usage
-1. If you want to suggest changes without directly editing the document, you can use the "Suggesting" mode.
-1. Click on the Toolbar, select "Editing" mode, and switch to "Suggesting."
+1. If you want to suggest changes without directly editing the document, you can use the _**"Suggesting"**_ mode.
+1. Click on the Toolbar, select _**"Editing"**_ mode, and switch to _**"Suggesting."**_
 1. Make changes to the document, and they will appear as suggestions rather than direct edits.
 
 # keyboard shortcuts
@@ -294,7 +297,7 @@ https://support.google.com/docs/answer/179738?hl=en&co=GENIE.Platform%3DDesktop#
 Here are some common issues users may encounter with the toolbar in Google Docs and how to resolve them:
 ### Missing Toolbar:
 > Usage
-* To resolve this, press the "Ctrl + Shift + F" keyboard shortcut to toggle the toolbar's visibility.
+* To resolve this, press the _**"Ctrl + Shift + F"**_ keyboard shortcut to toggle the toolbar's visibility.
 
 ### Toolbar Buttons Not Responding:
 > Usage
