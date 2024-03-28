@@ -267,9 +267,11 @@ Here's a brief overview of collaboration features accessible from the toolbar:
 
 ### Suggestions:
 > Usage
-1. If you want to suggest changes without directly editing the document, you can use the _**"Suggesting"**_ mode.
-1. Click on the Toolbar, select _**"Editing"**_ mode, and switch to _**"Suggesting."**_
-1. Make changes to the document, and they will appear as suggestions rather than direct edits.
+1. If you want to suggest changes without directly editing the document, you can use the Suggesting mode.
+1. On the Toolbar, click _**"Editing"**_ mode; in the drop-down menu, switch to _**"Suggesting"**_ mode.
+
+![Zight 2024-3-28 at 2 42 22 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/6518e89a-d07a-4fdc-bbc0-265301773f7c)
+3. Make changes to the document, and they will appear as suggestions rather than direct edits.
 
 # keyboard shortcuts
 Here are some useful keyboard shortcuts related to the toolbar in Google Docs for quick navigation and action:
