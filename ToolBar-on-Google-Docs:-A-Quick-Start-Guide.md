@@ -21,26 +21,25 @@ Here's a summary of the basic formatting options in the Google Docs Toolbar, inc
 
 
 1. **Bold:** The _**"B"**_ icon in the toolbar or use the keyboard shortcut _**"Ctrl + B"**_.
-> Usage: Select the text you want to bold and click the _**"B"**_ icon in the toolbar, or use the keyboard shortcut _**"Ctrl + B"**_. This makes the text bolder and thicker. 
+> Usage: Select the text you want to bold and click the **Bold** icon in the toolbar. This makes the text bolder and thicker. 
 2. **Italic:** The _**"I"**_ icon in the toolbar or use the keyboard shortcut _**"Ctrl + I"**_.
-> Usage: Select the text you want to italicize and click the _**"I"**_ icon in the toolbar, or use the keyboard shortcut _**"Ctrl + I"**_. This slants the text.
+> Usage: Select the text you want to italicize and click the **Italic** icon in the toolbar. This slants the text.
 3. **Underline:** The _**"U"**_ icon in the toolbar or use the keyboard shortcut _**"Ctrl + U"**_.
-> Usage: Select the text you want to underline and click the _**"U"**_ icon in the toolbar, or use the keyboard shortcut _**"Ctrl + U"**_. This adds a line under the text.
+> Usage: Select the text you want to underline and click the **Underline** icon in the toolbar. This adds a line under the text.
 4. **Text Color:** The _**"A"**_ icon in the toolbar. 
-> Usage: Select the text you want to change the color of and click the _**"A"**_ icon in the toolbar. This changes the text color.
+> Usage: Select the text you want to change the color of and click the **Text color** icon in the toolbar. This changes the text color.
 5. **Highlight:** The highlight color icon looks like a marker in the toolbar. 
-> Usage: Select the text you want to highlight, click the _**"highlight color"**_ icon, and choose the color. This adds a background color to the selected text.
+> Usage: Select the text you want to highlight, click the **Highlight color** icon, and choose the color. This adds a background color to the selected text.
 
 # Paragraph and Line Spacing
-The toolbar's line & paragraph spacing icon displays lines and arrows indicating spacing. Alternatively, the line & paragraph spacing option is in the "Format" menu.
+The toolbar's line & paragraph spacing icon displays lines and arrows indicating spacing. Alternatively, the line & paragraph spacing option is in the _**"Format"**_ menu.
 
 ![Zight 2024-3-27 at 1 08 35 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/46cb572c-4c25-465f-9531-1ebd5c84947c)
 
 ### Line Spacing
 > Usage: 
 1. Highlight the paragraphs you want to modify, or place the cursor anywhere in the paragraph.
-2. Click on the "line & paragraph spacing icon in the toolbar and choose your preferred option from the drop-down menu.
-3. Options include: _****"Single,"****_ _**"1.15,"**_ _**"1.5,"**_ and _**"Double,"**_ or select _**"Custom spacing"**_.
+2. Click on the _**"line & paragraph spacing"**_ icon in the toolbar and choose your preferred option from the drop-down menu.
 4. Select the desired spacing option and apply it to the highlighted paragraphs.
 
 ### Paragraph Spacing
@@ -259,13 +258,12 @@ This is a guide on how to insert hyperlinks and links to external websites or ot
 # Collaborative Features
 Here's a brief overview of collaboration features accessible from the toolbar:
 ### Comments:
-
-![Zight 2024-3-27 at 2 11 34 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/20d6f8e5-3650-47f5-b076-045368e515d3)
-
 > Usage
 1. Click on the text or area in the document where you want to leave a comment.
 1. In the Toolbar, locate the _**"Comments"**_ icon, often represented by a speech bubble
-1. Click the icon to add a comment. You can mention collaborators by typing _**"@"**_ followed by their email addresses to notify them.
+
+![Zight 2024-3-27 at 2 11 34 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/20d6f8e5-3650-47f5-b076-045368e515d3)
+3. Click the icon to add a comment. You can mention collaborators by typing _**"@"**_  followed by their email addresses to notify them.
 
 ### Suggestions:
 > Usage
@@ -275,7 +273,6 @@ Here's a brief overview of collaboration features accessible from the toolbar:
 
 # keyboard shortcuts
 Here are some useful keyboard shortcuts related to the toolbar in Google Docs for quick navigation and action:
-https://support.google.com/docs/answer/179738?hl=en&co=GENIE.Platform%3DDesktop#zippy=%2Cpc-shortcuts%2Cchrome-os-shortcuts
 * **Bold:** Ctrl + B
 * **Italic:** Ctrl + I
 * **Underline:** Ctrl + U
@@ -292,6 +289,7 @@ https://support.google.com/docs/answer/179738?hl=en&co=GENIE.Platform%3DDesktop#
 * **Bulleted List:** Ctrl + Shift + 8
 * **Numbered List:** Ctrl + Shift + 7
 * **Open Spell Check:** F7
+* [More keyboard shortcuts](https://support.google.com/docs/answer/179738?hl=en&co=GENIE.Platform%3DDesktop#zippy=%2Cpc-shortcuts%2Cchrome-os-shortcuts)
 
 # Troubleshooting Tips
 Here are some common issues users may encounter with the toolbar in Google Docs and how to resolve them:
@@ -301,7 +299,7 @@ Here are some common issues users may encounter with the toolbar in Google Docs 
 
 ### Toolbar Buttons Not Responding:
 > Usage
-* Try refreshing the page (F5 or Command + R) to see if it resolves the issue.
+* Try refreshing the page _**(F5 or Command + R)**_ to see if it resolves the issue.
 * If the problem persists, try using Google Docs in a different web browser or clearing the browser cache and cookies.
 
 ### Limited Functionality on Mobile Devices:
