@@ -32,7 +32,7 @@ Here's a summary of the basic formatting options in the Google Docs Toolbar, inc
 > Usage: Select the text you want to highlight, click the **Highlight color** icon, and choose the color. This adds a background color to the selected text.
 
 # Paragraph and Line Spacing
-The toolbar's line & paragraph spacing icon displays lines and arrows indicating spacing. Alternatively, the line & paragraph spacing option is in the _**"Format"**_ menu.
+The toolbar's line & paragraph spacing icon displays lines and arrows indicating spacing.
 
 ![Zight 2024-3-27 at 1 08 35 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/46cb572c-4c25-465f-9531-1ebd5c84947c)
 
