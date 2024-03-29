@@ -77,7 +77,11 @@ Here's a guide on how to create tables using the toolbar in Google Docs and cove
 
 * **Borders**
 > Usage
-1. Highlight the borders you want to merge. 
+
+Firstly, highlight the borders you want to merge. 
+
+![Zight 2024-3-29 at 9 40 43 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/61c4efa9-0eb8-4732-9ce8-4ea6f41ec1a8)
+
 1. Click the _**“Border color”**_ icon on the toolbar to add color to the highlighted border 
 1. Click the _**“Border width”**_ icon to set the thickness of the highlighted border
 1. Click the _**“Border dash”**_ icon to customize the look of the highlighted border
