@@ -66,14 +66,14 @@ Here's a guide on how to create tables using the toolbar in Google Docs and cove
 1. Click inside a cell.
 1. Click _**“Format”**_ on the toolbar.
 1. In the pop-up window, click the _**"Table"**_ icon.
-1. Select "Insert row above," "Insert row below," "Insert column left," or "Insert column right" as needed.
+1. Select Insert row above, Insert row below, Insert column left, or Insert column right as needed.
 
 * **Merging Cell**
 > Usage
 1. Highlight the cells you want to merge.
 1. Click _**“Format”**_ on the toolbar.
 1. In the pop-up window, click the _**"Table"**_ icon.
-1. Select _**"Merge cells"**_.
+1. Select _**"Merge cells."**_
 
 * **Borders**
 > Usage
@@ -91,7 +91,7 @@ Here's a guide on how to create tables using the toolbar in Google Docs and cove
 * **Table Alignment**
 > Usage
 1. Select the cell or highlight the entire table.
-1. Use the alignment options in the toolbar _**(left-align, center-align, and right-align)**_ to align the overall table.
+1. Use the alignment options in the toolbar to align the overall table.
 
 * **Cell Padding**
 > Usage
@@ -120,13 +120,13 @@ The bulleted list is represented by three dots and three lines on the Google Doc
 * **How to create a bulleted list**
 > Usage
 1. Place the cursor where you want your bulleted list.
-1. Click the _**"Bulled List"**_ icon in the toolbar, and a bullet point will appear.
+1. Click the _**"Bulleted List"**_ icon in the toolbar, and a bullet point will appear.
 
 * **Indenting Bulleted list**
 > Usage
-1. Press "**_Enter_**" to create a new bulleted point,
-1. Press "**_Tab_**" to create a sub-list,
-1. Press "**_Shift + Tab_**" to go back to the main list level.
+1. Press **_"Enter"_** to create a new bulleted point,
+1. Press **_"Tab"_** to create a sub-list,
+1. Press **_"Shift + Tab"_** to go back to the main list level.
 
 **Changing Bullet Style**
 > Usage
@@ -145,9 +145,9 @@ The numbered list is represented by numbers 1, 2, and 3 on the Google Doc toolba
 
 * **Indenting Numbered list**
 > Usage
-1. Press "**_Enter_**" to create a new numbered point.
-1. Press "**_Tab_**" to create a sub-list,
-1. Press "**_Shift + Tab_**" to go back to the main list level.
+1. Press **_"Enter"_** to create a new numbered point.
+1. Press **_"Tab"_** to create a sub-list,
+1. Press **_"Shift + Tab"_** to go back to the main list level.
 
 **Changing Numbering Style**
 > Usage
@@ -165,21 +165,21 @@ This is a guide on how to align text using the toolbar in Google Docs and indent
 The left-align icon is represented by some lines of text aligned to the left
 > Usage
 1. Place your cursor where you want to left-align your text.
-1. Click the "**_Left-align_**" icon in the toolbar to align your text to the left.
+1. Click the **_"Left-align"_** icon in the toolbar to align your text to the left.
 
 * **Center Alignment**
 
 Centered lines represent the center-align icon
 > Usage
 1. Place your cursor where you want to center-align your text.
-1. Click the "**_Center-align_**" icon in the toolbar to center align.
+1. Click the **_"Center-align"_** icon in the toolbar to center align.
 
 * **Right Alignment**
 
 The right-align icon is represented by some lines of text aligned to the right
 > Usage
 1. Place your cursor where you want to right-align your text.
-1. Click the "**_Right-align_**" icon in the toolbar to center align.
+1. Click the **_"Right-align"_** icon in the toolbar to center align.
 
 ### Indentation Options for Paragraphs
 * **Increase Indent**
@@ -188,7 +188,7 @@ The Increase-Indent icon is represented by some lines of text and an arrow point
 ![Zight 2024-3-27 at 10 26 25 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/8f6c405e-ecd2-49d2-985e-bf683a9278e7)
 > Usage
 1. Place your cursor at the beginning of the paragraph you want to indent.
-1. Click the "**_Increase-indent_**" icon in the toolbar to move the paragraph to the right.
+1. Click the **_"Increase-indent"_** icon in the toolbar to move the paragraph to the right.
 
 * **Decrease Indent**
 The Decrease-Indent icon is represented by some lines of text and an arrow pointing to the left
@@ -196,7 +196,7 @@ The Decrease-Indent icon is represented by some lines of text and an arrow point
 ![Zight 2024-3-27 at 10 33 20 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/b877b9b2-05ec-4731-8933-4500cd425a42)
 > Usage
 1. Place your cursor at the beginning of the paragraph you want to indent.
-1. Click the "**_Decrease-indent_**" icon in the toolbar to move the paragraph to the left.
+1. Click the **_"Decrease-indent"_** icon in the toolbar to move the paragraph to the left.
 
 # Styles and Heading
 This is a guide on how to apply the different text styles and headings available in the toolbar in Google Docs
@@ -205,8 +205,8 @@ This is a guide on how to apply the different text styles and headings available
 ### Applying Styles and Headings
 > Usage
 1. Highlight the text to which you want to apply a specific style and heading.
-1. Click on the drop-down menu to reveal a list of available styles, including _**"Normal Text," "Title," "Subtitle,"**_ and the heading levels _**(H1 to H6)**_.
-1. Choose the applicable style or heading from the menu
+1. Click on the drop-down menu to reveal a list of available styles, including Normal Text, Title, Subtitle, and the heading levels(H1 to H6).
+1. Choose the applicable style or heading from the menu.
 
 # Inserting and Formatting Images
 This is a guide on how to insert images using the toolbar in Google Docs and basic image formatting options like resizing and text wrapping
