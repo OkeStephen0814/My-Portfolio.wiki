@@ -61,21 +61,21 @@ Here's a guide on how to create tables using the toolbar in Google Docs and cove
 1. Hover over the grid, and a grid of cells will appear. Select the number of rows and columns you need.
 
 ### Basic Table Formatting
-* **Inserting Additional Rows/Columns**
+#### Inserting Additional Rows/Columns
 > Usage
 1. Click inside a cell.
 1. Click _**“Format”**_ on the toolbar.
 1. In the pop-up window, click the _**"Table"**_ icon.
 1. Select Insert row above, Insert row below, Insert column left, or Insert column right as needed.
 
-* **Merging Cell**
+#### Merging Cell
 > Usage
 1. Highlight the cells you want to merge.
 1. Click _**“Format”**_ on the toolbar.
 1. In the pop-up window, click the _**"Table"**_ icon.
 1. Select _**"Merge cells."**_
 
-* **Borders**
+#### Borders
 > Usage
 
 Firstly, highlight the borders you want to merge. 
@@ -86,29 +86,29 @@ Firstly, highlight the borders you want to merge.
 1. Click the _**“Border width”**_ icon to set the thickness of the highlighted border
 1. Click the _**“Border dash”**_ icon to customize the look of the highlighted border
 
-* **Cell Background Color**
+#### Cell Background Color
 > Usage
 1. Select the cell you want to color.
 1. Click the _**“Background color”**_ icon on the toolbar, represented with a paint bucket
 1. Select a color from the color palette and apply it to the selected cell as a background color
 
-* **Table Alignment**
+#### Table Alignment
 > Usage
 1. Select the cell or highlight the entire table.
 1. Use the alignment options in the toolbar to align the overall table.
 
-* **Cell Padding**
+#### Cell Padding
 > Usage
 1. Click inside a cell,
 1. Click _**“Format”**_ on the toolbar, click the _**“Table”**_ icon, and select _**"Table Properties"**_.
 1. Adjust the cell padding on the table properties window to control the space between the cell borders and cell contents
 
-* **Resize Columns**
+#### Resize Columns
 > Usage
 1. Hover over the left or right borderline of a column until the cursor becomes a double-sided arrow.
 1. Drag the borderline to adjust its width.
 
-* **Resize Rows**
+#### Resize Rows
 > Usage
 1. Hover over the top or bottom border line of a row until the cursor becomes a double-sided arrow.
 1. Drag the borderline to adjust its height.
