@@ -205,7 +205,7 @@ This is a guide on how to apply the different text styles and headings available
 ### Applying Styles and Headings
 > Usage
 1. Highlight the text to which you want to apply a specific style and heading.
-1. Click on the drop-down menu to reveal a list of available styles, including Normal Text, Title, Subtitle, and the heading levels(H1 to H6).
+1. Click on the drop-down menu to reveal a list of available styles and heading levels.
 1. Choose the applicable style or heading from the menu.
 
 # Inserting and Formatting Images
@@ -232,7 +232,7 @@ This is a guide on how to insert images using the toolbar in Google Docs and bas
 1. A menu will appear under the image.
 1. Choose the desired text wrapping options in the menu:
 * **In-line:** places the image in line with the text.
-* Wrap text: wraps the text around the image.
+* **Wrap text:** wraps the text around the image.
 **Break text:** moves the image to the next line.
 * **Behind text:** moves the image behind the text.
 * **In front of text:** moves the image in front of the text. 
@@ -245,7 +245,7 @@ This is a guide on how to insert hyperlinks and links to external websites or ot
 ### Inserting Hyperlinks
 > Usage
 1. Select the text you want to turn into a hyperlink.
-1. Click the **_Insert link_** icon in the toolbar, and a dialog box will appear.
+1. Click the **_"Insert link"_** icon in the toolbar, and a dialog box will appear.
 1. If you are linking to an external document, enter the web address (URL) in the link field and click apply
 1. If you are linking to another document in Google Docs, search for the document in the dialog box and click apply
 
@@ -253,7 +253,7 @@ This is a guide on how to insert hyperlinks and links to external websites or ot
 > Usage
 1. Select the linked text,
 1. A menu will appear.
-1. Click the **_Edit link_** icon to change the URL or the **_Remove link_** icon to remove the link.
+1. Click the **_"Edit link"_** icon to change the URL or the **_"Remove link"_** icon to remove the link.
 
 # Collaborative Features
 Here's a brief overview of collaboration features accessible from the toolbar:
