@@ -10,7 +10,7 @@ After reading this guide, you'll have a good knowledge of the Google Docs toolba
 
 # How to Access the ToolBar
 Here are some methods to access the toolbar:
-1. Press _**"Ctrl + Shift + F"**_ to get the toolbar.
+1. Press _**"Ctrl + Shift + F"**_ to get the toolbar or
 1. Click the arrow facing down in the top right corner of the action bar
 
 ![Zight 2024-3-28 at 1 57 03 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/b9c8431a-6ee5-4833-88d1-205a8edba3d7)
@@ -34,18 +34,18 @@ Here's a summary of the basic formatting options in the Google Docs Toolbar, inc
 > Select the text you want to highlight, click the **Highlight color** icon, and choose the color. This adds a background color to the selected text.
 
 # Paragraph and Line Spacing
-The toolbar's line & paragraph spacing icon displays lines and arrows indicating spacing.
+Here's a guide on how to add paragraph and line spacing using the Google Docs toolbar. The line & paragraph spacing icon is displayed with lines and arrows indicating spacing.
 
 ![Zight 2024-3-27 at 1 08 35 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/46cb572c-4c25-465f-9531-1ebd5c84947c)
 
 ### Line Spacing
-> Usage: 
+> Follow the steps below to apply line spacing: 
 1. Highlight the paragraphs you want to modify, or place the cursor anywhere in the paragraph.
 2. Click on the _**"line & paragraph spacing"**_ icon in the toolbar and choose your preferred option from the drop-down menu.
 4. Select the desired spacing option and apply it to the highlighted paragraphs.
 
 ### Paragraph Spacing
-> Usage:
+> Follow the steps below to apply paragraph spacing:
 1. Place the cursor where you want to adjust line spacing within a paragraph.
 2. Click on the _**"line & paragraph spacing"**_ icon in the toolbar.
 3. In the pop-up window, adjust the spacing before and after the paragraph, affecting the selected paragraph or the paragraph where the cursor is placed.
