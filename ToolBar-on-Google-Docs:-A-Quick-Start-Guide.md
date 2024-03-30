@@ -21,15 +21,15 @@ Here's a summary of the basic formatting options in the Google Docs Toolbar, inc
 
 
 1. **Bold:** The _**"B"**_ icon in the toolbar or use the keyboard shortcut _**"Ctrl + B"**_.
-> Usage: Select the text you want to bold and click the **Bold** icon in the toolbar. This makes the text bolder and thicker. 
+> Select the text you want to bold and click the **Bold** icon in the toolbar. This makes the text bolder and thicker. 
 2. **Italic:** The _**"I"**_ icon in the toolbar or use the keyboard shortcut _**"Ctrl + I"**_.
-> Usage: Select the text you want to italicize and click the **Italic** icon in the toolbar. This slants the text.
+> Select the text you want to italicize and click the **Italic** icon in the toolbar. This slants the text.
 3. **Underline:** The _**"U"**_ icon in the toolbar or use the keyboard shortcut _**"Ctrl + U"**_.
-> Usage: Select the text you want to underline and click the **Underline** icon in the toolbar. This adds a line under the text.
+> Select the text you want to underline and click the **Underline** icon in the toolbar. This adds a line under the text.
 4. **Text Color:** The _**"A"**_ icon in the toolbar. 
-> Usage: Select the text you want to change the color of and click the **Text color** icon in the toolbar. This changes the text color.
+> Select the text you want to change the color of and click the **Text color** icon in the toolbar. This changes the text color.
 5. **Highlight:** The highlight color icon looks like a marker in the toolbar. 
-> Usage: Select the text you want to highlight, click the **Highlight color** icon, and choose the color. This adds a background color to the selected text.
+> Select the text you want to highlight, click the **Highlight color** icon, and choose the color. This adds a background color to the selected text.
 
 # Paragraph and Line Spacing
 The toolbar's line & paragraph spacing icon displays lines and arrows indicating spacing.
