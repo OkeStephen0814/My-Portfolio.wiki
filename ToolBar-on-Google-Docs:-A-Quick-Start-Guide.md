@@ -6,10 +6,12 @@ Google Docs is a cloud-based word-processing application developed by Google tha
 # What is the Google Docs Toolbar? 
 The Google Docs Toolbar is a set of tools and options that appear at the top of the Google Docs interface. It provides quick access to various formatting and editing features to enhance the document creation and editing experience.
 
+After reading this guide, you'll have a good knowledge of the Google Docs toolbar, it's features, it's basic formatting options and steps to carry out any desired task. 
+
 # How to Access the ToolBar
 Here are some methods to access the toolbar:
 1. Press _**"Ctrl + Shift + F"**_ to get the toolbar.
-1. Press the arrow facing down in the top right corner of the action bar
+1. Click the arrow facing down in the top right corner of the action bar
 
 ![Zight 2024-3-28 at 1 57 03 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/b9c8431a-6ee5-4833-88d1-205a8edba3d7)
 
@@ -21,13 +23,13 @@ Here's a summary of the basic formatting options in the Google Docs Toolbar, inc
 
 
 1. **Bold:** The _**"B"**_ icon in the toolbar or use the keyboard shortcut _**"Ctrl + B"**_.
-> Select the text you want to bold and click the **Bold** icon in the toolbar. This makes the text bolder and thicker. 
+> Select the text you want to make bold and click the **Bold** icon in the toolbar. This makes the text bolder and thicker. 
 2. **Italic:** The _**"I"**_ icon in the toolbar or use the keyboard shortcut _**"Ctrl + I"**_.
 > Select the text you want to italicize and click the **Italic** icon in the toolbar. This slants the text.
 3. **Underline:** The _**"U"**_ icon in the toolbar or use the keyboard shortcut _**"Ctrl + U"**_.
-> Select the text you want to underline and click the **Underline** icon in the toolbar. This adds a line under the text.
+> Select the text you want to underline and click the **Underline** icon in the toolbar. This underlines the text.
 4. **Text Color:** The _**"A"**_ icon in the toolbar. 
-> Select the text you want to change the color of and click the **Text color** icon in the toolbar. This changes the text color.
+> Select the text you want to change the color and click the **Text color** icon in the toolbar. This changes the text color.
 5. **Highlight:** The highlight color icon looks like a marker in the toolbar. 
 > Select the text you want to highlight, click the **Highlight color** icon, and choose the color. This adds a background color to the selected text.
 
