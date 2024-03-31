@@ -305,23 +305,19 @@ Here are some useful keyboard shortcuts related to the toolbar in Google Docs fo
 # Troubleshooting Tips
 Here are some common issues users may encounter with the toolbar in Google Docs and how to resolve them:
 ### Missing Toolbar:
-> Usage
-* To resolve this, press the _**"Ctrl + Shift + F"**_ keyboard shortcut to toggle the toolbar's visibility.
+* To resolve this, press _**"Ctrl + Shift + F"**_ on your keyboard to toggle the toolbar's visibility.
 
 ### Toolbar Buttons Not Responding:
-> Usage
-* Try refreshing the page _**(F5 or Command + R)**_ to see if it resolves the issue.
-* If the problem persists, try using Google Docs in a different web browser or clearing the browser cache and cookies.
+* Refresh the page _**(F5 or Command + R)**_ to see if it resolves the issue.
+* If the problem persists, use Google Docs in a different web browser or clear the browser cache and cookies.
 
 ### Limited Functionality on Mobile Devices:
-> Usage
 * Users accessing Google Docs on mobile devices may encounter limited toolbar functionality compared to the desktop version.
-* Consider using the Google Docs mobile app for a more streamlined experience on smartphones and tablets.
+* Use the Google Docs mobile app for a more streamlined experience on smartphones and tablets.
 
 ### Browser Extension Interference:
-> Usage
-* Try disabling browser extensions one by one to identify if any particular extension is causing the issue.
-* Alternatively, try accessing Google Docs in an incognito/private browsing window with all extensions disabled.
+* Disable browser extensions one by one to identify any extension causing the issue.
+* Alternatively, access Google Docs in an incognito/private browsing window with all extensions disabled.
 
 
 
