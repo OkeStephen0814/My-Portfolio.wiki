@@ -62,6 +62,8 @@ Here's a guide on how to create tables using the toolbar in Google Docs and cove
 2. In the pop-up window, click the _**"Table"**_ icon.
 1. Hover over the grid, and a grid of cells will appear. Select the number of rows and columns you need.
 
+https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/2ab578f6-2838-41c0-a5a2-be8ad8df85a0
+
 ### Basic Table Formatting
 #### Inserting Additional Rows/Columns
 > Usage
