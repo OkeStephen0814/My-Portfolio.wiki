@@ -65,6 +65,7 @@ Here's a guide on how to create tables using the toolbar in Google Docs and cove
 https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/2ab578f6-2838-41c0-a5a2-be8ad8df85a0
 
 ### Basic Table Formatting
+basic table formatting options such as inserting additional rows and columns, merging cells, borders, and colors
 #### Inserting Additional Rows/Columns
 > Usage
 1. Click inside a cell.
