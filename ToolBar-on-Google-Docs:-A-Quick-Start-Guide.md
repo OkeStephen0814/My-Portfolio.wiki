@@ -39,13 +39,13 @@ Here's a guide on how to add paragraph and line spacing using the Google Docs to
 ![Zight 2024-3-27 at 1 08 35 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/46cb572c-4c25-465f-9531-1ebd5c84947c)
 
 ### Line Spacing
-> Follow the steps below to apply line spacing: 
+Follow the steps below to apply line spacing: 
 1. Highlight the paragraphs you want to modify, or place the cursor anywhere in the paragraph.
 2. Click on the _**"line & paragraph spacing"**_ icon in the toolbar and choose your preferred option from the drop-down menu.
 4. Select the desired spacing option and apply it to the highlighted paragraphs.
 
 ### Paragraph Spacing
-> Follow the steps below to apply paragraph spacing:
+Follow the steps below to apply paragraph spacing:
 1. Place the cursor where you want to adjust line spacing within a paragraph.
 2. Click on the _**"line & paragraph spacing"**_ icon in the toolbar.
 3. In the pop-up window, adjust the spacing before and after the paragraph, affecting the selected paragraph or the paragraph where the cursor is placed.
@@ -54,7 +54,7 @@ Here's a guide on how to add paragraph and line spacing using the Google Docs to
 Here's a guide on how to create tables using the toolbar in Google Docs and cover basic table formatting options such as inserting additional rows and columns, merging cells, borders, and colors:
 
 ### Table Creation
-> Usage
+Follow the steps below to create a table:
 1. Place the cursor on the location in your document where you want to insert the table; click _**“Insert”**_ on the toolbar.
 
 ![Zight 2024-3-27 at 8 10 16 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/c19b26d2-37ad-41d2-a7d6-ba752918cc8b)
@@ -65,23 +65,23 @@ Here's a guide on how to create tables using the toolbar in Google Docs and cove
 https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/2ab578f6-2838-41c0-a5a2-be8ad8df85a0
 
 ### Basic Table Formatting
-basic table formatting options such as inserting additional rows and columns, merging cells, borders, and colors
+This section covers the basic table formatting options such as inserting additional rows and columns, merging cells, borders, and colors
 #### Inserting Additional Rows/Columns
-> Usage
+Follow the steps below to add additional rows and columns to your table:
 1. Click inside a cell.
 1. Click _**“Format”**_ on the toolbar.
 1. In the pop-up window, click the _**"Table"**_ icon.
 1. Select Insert row above, Insert row below, Insert column left, or Insert column right as needed.
 
 #### Merging Cell
-> Usage
+Follow the steps below to merge cells together:
 1. Highlight the cells you want to merge.
 1. Click _**“Format”**_ on the toolbar.
 1. In the pop-up window, click the _**"Table"**_ icon.
 1. Select _**"Merge cells."**_
 
 #### Borders
-> Usage
+Follow the steps below for border formatting options:
 
 Firstly, highlight the borders you want to merge. 
 
@@ -92,29 +92,29 @@ Firstly, highlight the borders you want to merge.
 1. Click the _**“Border dash”**_ icon to customize the look of the highlighted border
 
 #### Cell Background Color
-> Usage
+Follow the steps below to add a background color to any cell in the table:
 1. Select the cell you want to color.
 1. Click the _**“Background color”**_ icon on the toolbar, represented with a paint bucket
 1. Select a color from the color palette and apply it to the selected cell as a background color
 
 #### Table Alignment
-> Usage
+Follow the steps below to align the table as desired:
 1. Select the cell or highlight the entire table.
 1. Use the alignment options in the toolbar to align the overall table.
 
 #### Cell Padding
-> Usage
+Follow the steps below to apply paddings to your cell in the table:
 1. Click inside a cell,
 1. Click _**“Format”**_ on the toolbar, click the _**“Table”**_ icon, and select _**"Table Properties"**_.
 1. Adjust the cell padding on the table properties window to control the space between the cell borders and cell contents
 
 #### Resize Columns
-> Usage
+Follow the steps below to resize the columns:
 1. Hover over the left or right borderline of a column until the cursor becomes a double-sided arrow.
 1. Drag the borderline to adjust its width.
 
 #### Resize Rows
-> Usage
+Follow the steps below to resize the rows:
 1. Hover over the top or bottom border line of a row until the cursor becomes a double-sided arrow.
 1. Drag the borderline to adjust its height.
 
