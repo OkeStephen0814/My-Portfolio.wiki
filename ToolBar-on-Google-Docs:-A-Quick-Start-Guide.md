@@ -22,7 +22,8 @@ Here's a summary of the basic formatting options in the Google Docs Toolbar, inc
 ![Zight 2024-3-27 at 12 34 41 PM (1)](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/05d68c78-0107-4570-ae37-92c097b5a528)
 
 
-1. **Bold:** Select the text you want to make bold and click the **Bold (B)** icon in the toolbar. This makes the text bolder and thicker. 
+1. **Bold:** Select the text you want to make bold and click the **Bold (B)** icon in the toolbar. This makes the text bolder and thicker.
+ 
 2. **Italic:** Select the text you want to italicize and click the **Italic (I)** icon in the toolbar. This slants the text.
 3. **Underline:** Select the text you want to underline and click the **Underline (U)** icon in the toolbar. This underlines the text.
 4. **Text Color:** Select the text you want to change the color and click the **Text color (A)** icon in the toolbar. This changes the text color.
