@@ -162,33 +162,27 @@ This is a guide on how to align text using the toolbar in Google Docs and indent
 ![Zight 2024-3-27 at 10 20 20 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/7a2c856f-3d49-4e4a-8599-1d04267c2667)
 
 ### Text Alignment
-* **Left Alignment**
-
+#### Left Alignment
 The left-align icon is represented by some lines of text aligned to the left
-> Usage
 1. Place your cursor where you want to left-align your text.
 1. Click the **_"Left-align"_** icon in the toolbar to align your text to the left.
 
-* **Center Alignment**
-
-Centered lines represent the center-align icon
-> Usage
+#### Center Alignment
+The center-align icon is represented by some centered lines
 1. Place your cursor where you want to center-align your text.
 1. Click the **_"Center-align"_** icon in the toolbar to center align.
 
-* **Right Alignment**
-
+#### Right Alignment
 The right-align icon is represented by some lines of text aligned to the right
-> Usage
 1. Place your cursor where you want to right-align your text.
 1. Click the **_"Right-align"_** icon in the toolbar to center align.
 
 ### Indentation Options for Paragraphs
-* **Increase Indent**
+### Increase Indent
 The Increase-Indent icon is represented by some lines of text and an arrow pointing to the right
 
 ![Zight 2024-3-27 at 10 26 25 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/8f6c405e-ecd2-49d2-985e-bf683a9278e7)
-> Usage
+Follow the steps below to increase paragraph indent:
 1. Place your cursor at the beginning of the paragraph you want to indent.
 1. Click the **_"Increase-indent"_** icon in the toolbar to move the paragraph to the right.
 
@@ -196,7 +190,7 @@ The Increase-Indent icon is represented by some lines of text and an arrow point
 The Decrease-Indent icon is represented by some lines of text and an arrow pointing to the left
 
 ![Zight 2024-3-27 at 10 33 20 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/b877b9b2-05ec-4731-8933-4500cd425a42)
-> Usage
+Follow the steps below to reduce paragraph indent:
 1. Place your cursor at the beginning of the paragraph you want to indent.
 1. Click the **_"Decrease-indent"_** icon in the toolbar to move the paragraph to the left.
 
@@ -205,7 +199,7 @@ This is a guide on how to apply the different text styles and headings available
 
 ![Zight 2024-3-27 at 9 43 08 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/feaeee0d-3867-41bd-8bb6-0555643ed1bf)
 ### Applying Styles and Headings
-> Usage
+Follow the steps below to apply styles and headings:
 1. Highlight the text to which you want to apply a specific style and heading.
 1. Click on the drop-down menu to reveal a list of available styles and heading levels.
 1. Choose the applicable style or heading from the menu.
@@ -215,21 +209,21 @@ This is a guide on how to insert images using the toolbar in Google Docs and bas
 
 ![Zight 2024-3-27 at 8 18 48 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/c3cae144-b802-45d4-bae5-0df6d559a432)
 ### Inserting Images
-> Usage
+Follow the steps below to insert images:
 1. Place your cursor where you want to insert the image.
 1. Click the _**"Insert Image"**_ icon in the toolbar, represented by a square with mountains.
 1. In the drop-down menu, select where you want to upload the image from.
 1. Upload the image to your document.
 
 ### Basic Image Formatting Options
-* **Resizing Image**
-> Usage
+#### Resizing Images
+Follow the steps below to resize images:
 1. Click on the image inserted to select it.
 1. Use the corners and side handles to resize the image.
 1. Alternatively, click on the image and go to the _**"Format"**_ menu in the Toolbar, then choose _**"Image"**_ and select "Image Options" to input specific width and height values manually.
 
-* **Text Wrapping**
-> Usage
+#### Text Wrapping
+Follow the steps below to wrap text around your images:
 1. Click on the image inserted to select it.
 1. A menu will appear under the image.
 1. Choose the desired text wrapping options in the menu:
@@ -245,14 +239,14 @@ This is a guide on how to insert hyperlinks and links to external websites or ot
 ![Zight 2024-3-27 at 2 06 14 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/5b4f95be-bc20-445e-a2af-726be8225970)
 
 ### Inserting Hyperlinks
-> Usage
+Follow the steps below to insert a hyperlink to your document:
 1. Select the text you want to turn into a hyperlink.
 1. Click the **_"Insert link"_** icon in the toolbar, and a dialog box will appear.
 1. If you are linking to an external document, enter the web address (URL) in the link field and click apply
 1. If you are linking to another document in Google Docs, search for the document in the dialog box and click apply
 
 ### Changing or Removing Hyperlinks
-> Usage
+Follow the steps below to change or remove hyperlinks in your document:
 1. Select the linked text,
 1. A menu will appear.
 1. Click the **_"Edit link"_** icon to change the URL or the **_"Remove link"_** icon to remove the link.
@@ -260,7 +254,7 @@ This is a guide on how to insert hyperlinks and links to external websites or ot
 # Collaborative Features
 Here's a brief overview of collaboration features accessible from the toolbar:
 ### Comments:
-> Usage
+Follow the steps below to add comments in your document:
 1. Click on the text or area in the document where you want to leave a comment.
 1. In the Toolbar, locate the _**"Comments"**_ icon, often represented by a speech bubble
 
@@ -268,7 +262,7 @@ Here's a brief overview of collaboration features accessible from the toolbar:
 3. Click the icon to add a comment. You can mention collaborators by typing _**"@"**_  followed by their email addresses to notify them.
 
 ### Suggestions:
-> Usage
+Follow the steps below to add suggestions to your document:
 1. If you want to suggest changes without directly editing the document, you can use the Suggesting mode.
 1. On the Toolbar, click _**"Editing"**_ mode; in the drop-down menu, switch to _**"Suggesting"**_ mode.
 
