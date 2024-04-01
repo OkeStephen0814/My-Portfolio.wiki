@@ -22,16 +22,11 @@ Here's a summary of the basic formatting options in the Google Docs Toolbar, inc
 ![Zight 2024-3-27 at 12 34 41 PM (1)](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/05d68c78-0107-4570-ae37-92c097b5a528)
 
 
-1. **Bold:** The _**"B"**_ icon in the toolbar or use the keyboard shortcut _**"Ctrl + B"**_.
-> Select the text you want to make bold and click the **Bold** icon in the toolbar. This makes the text bolder and thicker. 
-2. **Italic:** The _**"I"**_ icon in the toolbar or use the keyboard shortcut _**"Ctrl + I"**_.
-> Select the text you want to italicize and click the **Italic** icon in the toolbar. This slants the text.
-3. **Underline:** The _**"U"**_ icon in the toolbar or use the keyboard shortcut _**"Ctrl + U"**_.
-> Select the text you want to underline and click the **Underline** icon in the toolbar. This underlines the text.
-4. **Text Color:** The _**"A"**_ icon in the toolbar. 
-> Select the text you want to change the color and click the **Text color** icon in the toolbar. This changes the text color.
-5. **Highlight:** The highlight color icon looks like a marker in the toolbar. 
-> Select the text you want to highlight, click the **Highlight color** icon, and choose the color. This adds a background color to the selected text.
+1. **Bold:** The _**"B"**_ icon in the toolbar. Select the text you want to make bold and click the **Bold** icon in the toolbar. This makes the text bolder and thicker. 
+2. **Italic:** The _**"I"**_ icon in the toolbar. Select the text you want to italicize and click the **Italic** icon in the toolbar. This slants the text.
+3. **Underline:** The _**"U"**_ icon in the toolbar. Select the text you want to underline and click the **Underline** icon in the toolbar. This underlines the text.
+4. **Text Color:** The _**"A"**_ icon in the toolbar. Select the text you want to change the color and click the **Text color** icon in the toolbar. This changes the text color.
+5. **Highlight:** The highlight color icon looks like a marker in the toolbar. Select the text you want to highlight, click the **Highlight color** icon, and choose the color. This adds a background color to the selected text.
 
 # Paragraph and Line Spacing
 Here's a guide on how to add paragraph and line spacing using the Google Docs toolbar. The line & paragraph spacing icon is displayed with lines and arrows indicating spacing.
@@ -85,7 +80,7 @@ Follow the steps below for border formatting options:
 
 ![Zight 2024-3-29 at 9 40 43 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/61c4efa9-0eb8-4732-9ce8-4ea6f41ec1a8)
 
-1. Highlight the borders you want to merge then click the _**“Border color”**_ icon on the toolbar to add color to the highlighted border 
+1. Highlight the borders you want to merge then click the _**“Border color”**_ icon on to add color to the highlighted border 
 1. Highlight the borders you want to merge then click the _**“Border width”**_ icon to set the thickness of the highlighted border
 1. Highlight the borders you want to merge then click the _**“Border dash”**_ icon to customize the look of the highlighted border
 
