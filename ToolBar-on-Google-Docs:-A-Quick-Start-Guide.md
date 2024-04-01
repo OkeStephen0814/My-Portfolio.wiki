@@ -119,19 +119,19 @@ The bulleted list is represented by three dots and three lines on the Google Doc
 ![Zight 2024-3-27 at 1 22 09 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/029eed82-6cad-440e-a74c-d06e1d89319e)
 
 
-* **How to create a bulleted list**
-> Usage
+#### How to create a bulleted list
+Follow the steps below to create a bulleted list:
 1. Place the cursor where you want your bulleted list.
 1. Click the _**"Bulleted List"**_ icon in the toolbar, and a bullet point will appear.
 
-* **Indenting Bulleted list**
-> Usage
+#### Indenting Bulleted list
+Follow the steps below to indent a bulleted list:
 1. Press **_"Enter"_** to create a new bulleted point,
 1. Press **_"Tab"_** to create a sub-list,
 1. Press **_"Shift + Tab"_** to go back to the main list level.
 
-**Changing Bullet Style**
-> Usage
+#### Changing Bullet Style
+Follow the steps below to change bullet style:
 1. Click the arrow next to the bulleted list in the toolbar.
 1. In the drop-down menu, choose a bullet style from the options available.
 
@@ -140,19 +140,19 @@ The numbered list is represented by numbers 1, 2, and 3 on the Google Doc toolba
 
 ![Zight 2024-3-27 at 1 36 12 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/b5af9860-2668-41ea-91af-9cf36e7f395b)
 
-**How to create a Numbered list**
-> Usage
+#### How to create a Numbered list
+Follow the steps below to create a bulleted list:
 1. Place the cursor where you want your bulleted list.
 1. Click the _**"Numbered List"**_ icon in the toolbar, and a number will appear.
 
-* **Indenting Numbered list**
-> Usage
+#### Indenting Numbered list
+Follow the steps below to indent a numbered list:
 1. Press **_"Enter"_** to create a new numbered point.
 1. Press **_"Tab"_** to create a sub-list,
 1. Press **_"Shift + Tab"_** to go back to the main list level.
 
-**Changing Numbering Style**
-> Usage
+#### Changing Numbering Style
+Follow the steps below to change numbering style:
 1. Click the arrow next to the numbered list in the toolbar.
 1. In the drop-down menu, choose a numbering style from the options available.
 
