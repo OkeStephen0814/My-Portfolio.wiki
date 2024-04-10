@@ -87,6 +87,8 @@ Follow the steps below for border formatting options:
 
 #### Cell Background Color
 Follow the steps below to add a background color to any cell in the table:
+
+![Zight 2024-4-10 at 11 19 03 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/57ead7f3-84c1-4bde-add1-5d0ebcd65036)
 1. Select the cell you want to color.
 1. Click the _**“Background color”**_ icon on the toolbar, represented with a paint bucket
 1. Select a color from the color palette and apply it to the selected cell as a background color
