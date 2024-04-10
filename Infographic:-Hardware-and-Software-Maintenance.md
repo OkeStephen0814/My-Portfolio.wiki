@@ -1,1 +1,1 @@
-![Hardware and Software Maintenance](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/12bb688a-5c93-48f2-8e7d-0a5fcba4b3de)
+![Hardware and Software Maintenance (2)](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/01706672-5178-4181-9493-a558793701dd)
