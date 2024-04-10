@@ -76,8 +76,6 @@ Follow the steps below to merge cells together:
 1. In the pop-up window, click the _**"Table"**_ icon.
 1. Select _**"Merge cells."**_
 
-https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/8483a962-f875-4b3f-8f1e-79a66ceea38a
-
 #### Borders
 Follow the steps below for border formatting options:
 
