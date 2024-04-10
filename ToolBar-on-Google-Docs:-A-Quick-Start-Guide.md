@@ -163,6 +163,7 @@ This is a guide on how to align text using the toolbar in Google Docs and indent
 ![Zight 2024-3-27 at 10 20 20 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/7a2c856f-3d49-4e4a-8599-1d04267c2667)
 
 ### Text Alignment
+This section is covers the text alignment options and how to apply them.
 #### Left Alignment
 The left-align icon is represented by some lines of text aligned to the left
 1. Place your cursor where you want to left-align your text.
@@ -179,6 +180,7 @@ The right-align icon is represented by some lines of text aligned to the right
 1. Click the **_"Right-align"_** icon in the toolbar to center align.
 
 ### Indentation Options for Paragraphs
+This section is covers the indentation options and how to apply them to your paragraphs.
 ### Increase Indent
 The Increase-Indent icon is represented by some lines of text and an arrow pointing to the right
 
