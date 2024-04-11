@@ -17,7 +17,7 @@ Here's a guide on how to create a table in Google Docs. Follow the steps below t
 
 https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/2ab578f6-2838-41c0-a5a2-be8ad8df85a0
 
-> Disclaimer: This is an example of software documentation and help content from My Portfolio's GitHub Wiki. I have no affiliation with Google Docs. This is only for illustration purposes. As of April 11, 2024, the information in this guide may be incorrect or outdated.
+> Disclaimer: This is an example of software documentation and help content from My Portfolio's GitHub Wiki. I have no affiliation with Google. This is only for illustration purposes. As of April 11, 2024, the information in this guide may be incorrect or outdated.
 
 
 
