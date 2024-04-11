@@ -17,4 +17,6 @@ Follow the steps below to create a table:
 
 https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/2ab578f6-2838-41c0-a5a2-be8ad8df85a0
 
+> Disclaimer: This is an example of software documentation and help content on the GitHub Wiki for My Portfolio. I'm not affiliated with Google Docs in any way. This is for example purposes only. The content in this guide may be incorrect or outdated as of April 11, 2024.
+
 
