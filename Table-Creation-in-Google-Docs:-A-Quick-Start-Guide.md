@@ -3,10 +3,8 @@ Google Docs is a cloud-based word-processing application developed by Google tha
 
 ![Zight 2024-3-27 at 2 20 49 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/18af1d37-3e37-4809-bccc-9a1c69a94e6c)
 
-After reading this guide, you'll have a good knowledge on how to create a table using the Google Docs toolbar and it's basic formatting options.
-
 # Table Creation and Formatting
-Here's a guide on how to create tables using the toolbar in Google Docs and cover basic table formatting options such as inserting additional rows and columns, merging cells, borders, and colors:
+Here's a guide on how to create a table in Google Docs:
 
 ### Table Creation
 Follow the steps below to create a table:
