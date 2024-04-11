@@ -9,3 +9,4 @@ Here you will find samples of my work, which includes infographics, diagrams, an
 
 ## Contact Me
 * [Okestephen0814@gmail.com](mailto:Okestephen0814@gmail.com)
+* [LinkedIn](https://www.linkedin.com/in/oke-stephen-anuoluwa-01672722a/)
