@@ -3,7 +3,7 @@ Google Docs is a cloud-based word-processing application developed by Google tha
 
 ![Zight 2024-3-27 at 2 20 49 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/18af1d37-3e37-4809-bccc-9a1c69a94e6c)
 
-# Table Creation and Formatting
+# Table Creation
 Here's a guide on how to create a table in Google Docs:
 
 ### Table Creation
