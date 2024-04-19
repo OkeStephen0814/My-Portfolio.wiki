@@ -17,7 +17,7 @@ Multiple versions of the same signal are produced to increase the error rate and
 
 ![Capture](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/502f8598-3f10-4225-b664-7c0250cbf51e)
 
-**Figure 1.** Pictorial representation of MIMO. (Adapted from Lemiyan _et al_., 2020)
+**Figure 1.** Pictorial representation of MIMO. (Adapted from Lemayian _et al_., 2020)
 
 
 ## History and Evolution of MIMO
