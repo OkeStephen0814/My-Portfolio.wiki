@@ -5,7 +5,7 @@
 1. [How MIMO Technology Improves Data in 5G Network](#how-mimo-technology-improves-data-in-5g-network)
 1. [What are the Limitations of MIMO Technology?](#what-are-the-limitations-of-mimo-technology)
 1. [What is the Future of MIMO?](#what-is-the-future-of-mimo)
-1. [What is the Future of MIMO?](#what-is-the-future-of-mimo)
+1. [Reference](#reference)
 
 ## What is MIMO?
 MIMO is a wireless technology that uses multiple antennas at the source (the transmitter) and the destination (the receiver). By allowing data to follow multiple signal paths at once, the antennas at each end of the communications circuit are combined to reduce errors, maximise data speed, and increase the capacity of radio transmissions.
