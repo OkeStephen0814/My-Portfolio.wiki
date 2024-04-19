@@ -15,7 +15,7 @@ Multiple versions of the same signal are produced to increase the error rate and
 
 * **Multiple-Output:** Refers to multiple antennas at the receiver (e.g., a smartphone or a computer). These antennas can receive and process multiple data streams simultaneously.
 
-![Capture](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/e1445b8c-0ce4-4242-b3b6-35d45ea25312)
+![Capture](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/502f8598-3f10-4225-b664-7c0250cbf51e)
 
 **Figure 1.** Pictorial representation of MIMO. (Adapted from Ramraj _et al_., 2021)
 
@@ -63,5 +63,5 @@ A significant change is currently occurring in wireless communication technology
 The successful application of massive MIMO technology in 5G and other networks shows how beneficial, integrable, and extensible it has proven to be. Furthermore, several revolutionary trends and evolutionary traits for massive MIMO have progressively surfaced in recent years, and these are anticipated to fundamentally alter the architecture of 6G wireless networks and systems in the future. More innovative technologies, architectures, and strategies, such as intelligent omni-surfaces (IOSs) and intelligent reflecting surfaces (IRSs), artificial intelligence (AI), THz communications, and cell-free architecture, will enable and improve the functions and performance of future massive MIMO systems. Massive MIMO will also lead to the emergence and success of a wider range of vertical applications, including remote sensing, vehicular communications, non-terrestrial communications, wireless localisation and sensing, and interplanetary communications.
 
 ## Reference
-Dangi, Ramraj & Lalwani, Praveen & Choudhary, Gaurav & You, Ilsun & Pau, Giovanni. (2021). Study and Investigation on 5G Technology: A Systematic Review. Sensors. 22. 26. 10.3390/s22010026. 
+Lemayian, Joel & Hamamreh, Jehad. (2020). Massive MIMO Channel Prediction Using Recurrent Neural Networks. 1. 10.46470/03d8ffbd.80623473. 
 
