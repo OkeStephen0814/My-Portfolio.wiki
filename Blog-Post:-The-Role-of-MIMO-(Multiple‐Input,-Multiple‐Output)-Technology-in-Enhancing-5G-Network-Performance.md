@@ -5,11 +5,15 @@
 1. [How MIMO Technology Improves Data in 5G Network](#how-mimo-technology-improves-data-in-5g-network)
 1. [What are the Limitations of MIMO Technology?](#what-are-the-limitations-of-mimo-technology)
 1. [What is the Future of MIMO?](#what-is-the-future-of-mimo)
+1. [What is the Future of MIMO?](#what-is-the-future-of-mimo)
 
 ## What is MIMO?
 MIMO is a wireless technology that uses multiple antennas at the source (the transmitter) and the destination (the receiver). By allowing data to follow multiple signal paths at once, the antennas at each end of the communications circuit are combined to reduce errors, maximise data speed, and increase the capacity of radio transmissions.
 Using the same frequency channel, MIMO splits a single data stream into multiple distinct streams simultaneously modulated and transmitted via distinct radio-antenna chains. Instead of negatively impacting "multipath interference," this ground-breaking method uses environmental structures and multipath signal reflections to enhance radio transmission performance.
 Multiple versions of the same signal are produced to increase the error rate and signal-to-noise ratio. This gives the data more chances to reach the receiving antenna, unaffected by fading. MIMO reduces congestion and improves connection stability by increasing the capacity of radio frequency (RF) systems.
+
+![Capture](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/e1445b8c-0ce4-4242-b3b6-35d45ea25312)
+
 * **Multiple-Input:** Refers to multiple antennas at the transmitter (a base station or a wireless router). These antennae can transmit several data streams at once.
 
 * **Multiple-Output:** Refers to multiple antennas at the receiver (e.g., a smartphone or a computer). These antennas can receive and process multiple data streams simultaneously.
@@ -55,4 +59,7 @@ Energy consumption: MIMO systems can use more energy due to increased complexity
 A significant change is currently occurring in wireless communication technology. Innovative technology known as massive MIMO expands on the traditional MIMO technique, which uses multiple antennas at the transmitter and receiver to enhance communication efficiency. However, Massive MIMO goes one step further by utilising a notably higher quantity of antennas at the base station to attain previously unheard-of reliability and data rates. 
 
 The successful application of massive MIMO technology in 5G and other networks shows how beneficial, integrable, and extensible it has proven to be. Furthermore, several revolutionary trends and evolutionary traits for massive MIMO have progressively surfaced in recent years, and these are anticipated to fundamentally alter the architecture of 6G wireless networks and systems in the future. More innovative technologies, architectures, and strategies, such as intelligent omni-surfaces (IOSs) and intelligent reflecting surfaces (IRSs), artificial intelligence (AI), THz communications, and cell-free architecture, will enable and improve the functions and performance of future massive MIMO systems. Massive MIMO will also lead to the emergence and success of a wider range of vertical applications, including remote sensing, vehicular communications, non-terrestrial communications, wireless localisation and sensing, and interplanetary communications.
+
+## Reference
+Dangi, Ramraj & Lalwani, Praveen & Choudhary, Gaurav & You, Ilsun & Pau, Giovanni. (2021). Study and Investigation on 5G Technology: A Systematic Review. Sensors. 22. 26. 10.3390/s22010026. 
 
