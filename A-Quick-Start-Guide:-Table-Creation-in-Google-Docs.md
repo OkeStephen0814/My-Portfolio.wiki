@@ -1,12 +1,12 @@
 # Table of Content
 1. [What is Google Docs](#what-is-google-docs)
 1. [Table Creation](#table-creation)
-# What is Google Docs?
+## What is Google Docs?
 Google Docs is a cloud-based word-processing application created by Google that allows users to create, edit, and save documents online, making collaboration and document sharing easier.
 
 ![Zight 2024-3-27 at 2 20 49 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/18af1d37-3e37-4809-bccc-9a1c69a94e6c)
 
-# Table Creation
+## Table Creation
 After reading this guide, you will know how to create a table in Google Docs using the steps outlined below:
 1. Place the cursor on the location in your document where you want to insert the table; click _**“Insert”**_ on the toolbar.
 
