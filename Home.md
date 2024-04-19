@@ -4,7 +4,7 @@ Here you will find samples of my work, which includes infographics, diagrams, an
 
 ## Table of Content
 1. [Infographic: Hardware and Software Maintenance](https://github.com/OkeStephen0814/My-Portfolio/wiki/Infographic:-Hardware-and-Software-Maintenance)
-1. [Table Creation in Google Docs: A Quick Start Guide](https://github.com/OkeStephen0814/My-Portfolio/wiki/Table-Creation-in-Google-Docs:-A-Quick-Start-Guide)
+1. [A Quick Start Guide: Table Creation in Google Docs](https://github.com/OkeStephen0814/My-Portfolio/wiki/A-Quick-Start-Guide:-Table-Creation-in-Google-Docs)
 
 
 ## Contact Me
