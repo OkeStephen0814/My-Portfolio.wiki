@@ -11,12 +11,14 @@
 MIMO is a wireless technology that uses multiple antennas at the source (the transmitter) and the destination (the receiver). By allowing data to follow multiple signal paths at once, the antennas at each end of the communications circuit are combined to reduce errors, maximise data speed, and increase the capacity of radio transmissions.
 Using the same frequency channel, MIMO splits a single data stream into multiple distinct streams simultaneously modulated and transmitted via distinct radio-antenna chains. Instead of negatively impacting "multipath interference," this ground-breaking method uses environmental structures and multipath signal reflections to enhance radio transmission performance.
 Multiple versions of the same signal are produced to increase the error rate and signal-to-noise ratio. This gives the data more chances to reach the receiving antenna, unaffected by fading. MIMO reduces congestion and improves connection stability by increasing the capacity of radio frequency (RF) systems.
-
-![Capture](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/e1445b8c-0ce4-4242-b3b6-35d45ea25312)
-
 * **Multiple-Input:** Refers to multiple antennas at the transmitter (a base station or a wireless router). These antennae can transmit several data streams at once.
 
 * **Multiple-Output:** Refers to multiple antennas at the receiver (e.g., a smartphone or a computer). These antennas can receive and process multiple data streams simultaneously.
+
+![Capture](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/e1445b8c-0ce4-4242-b3b6-35d45ea25312)
+
+**Figure 1.** Pictorial representation of MIMO. (Adapted from Ramraj, 2021)
+
 
 ## History and Evolution of MIMO
 The history and development of MIMO technology in wireless networks span several decades. During that time, significant progress has been made in the search for more dependable and effective wireless communication. The 1970s saw the beginning of MIMO research, though most of it was concerned with multi-channel systems and interference. The 1970s research laid the groundwork for the 1980s theory of cross-coupled networks, which was crucial for developing the first MIMO systems. Basic beam switching and signal propagation were accessible by the 1990s, but processing power constraints prevented further development. 
