@@ -9,7 +9,9 @@
 
 ## What is MIMO?
 MIMO is a wireless technology that uses multiple antennas at the source (the transmitter) and the destination (the receiver). By allowing data to follow multiple signal paths at once, the antennas at each end of the communications circuit are combined to reduce errors, maximise data speed, and increase the capacity of radio transmissions.
-Using the same frequency channel, MIMO splits a single data stream into multiple distinct streams simultaneously modulated and transmitted via distinct radio-antenna chains. Instead of negatively impacting "multipath interference," this ground-breaking method uses environmental structures and multipath signal reflections to enhance radio transmission performance.
+
+Using the same frequency channel, MIMO splits a single data stream into multiple distinct streams simultaneously modulated and transmitted via distinct radio-antenna chains. This innovative technique uses environmental structures and multipath signal reflections to improve radio transmission performance, rather than adversely affecting "multipath interference."
+
 Multiple versions of the same signal are produced to increase the error rate and signal-to-noise ratio. This gives the data more chances to reach the receiving antenna, unaffected by fading. MIMO reduces congestion and improves connection stability by increasing the capacity of radio frequency (RF) systems.
 * **Multiple-Input:** Refers to multiple antennas at the transmitter (a base station or a wireless router). These antennae can transmit several data streams at once.
 
