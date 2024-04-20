@@ -1,4 +1,4 @@
-### # Table of Content
+# Table of Content
 1. [What is MIMO?](#what-is-mimo)
 1. [History and Evolution of MIMO](#history-and-evolution-of-mimo)
 1. [How is MIMO Integrated Into the 5G Network?](#how-is-mimo-integrated-into-the-5g-network)
