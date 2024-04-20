@@ -22,46 +22,50 @@ Multiple versions of the same signal are produced to increase the error rate and
 
 
 ## History and Evolution of MIMO
-The history and development of MIMO technology in wireless networks span several decades. During that time, significant progress has been made in the search for more dependable and effective wireless communication. The 1970s saw the beginning of MIMO research, though most of it was concerned with multi-channel systems and interference. The 1970s research laid the groundwork for the 1980s theory of cross-coupled networks, which was crucial for developing the first MIMO systems. Basic beam switching and signal propagation were accessible by the 1990s, but processing power constraints prevented further development. 
+The history and development of MIMO technology in wireless networks span several decades. The 1970s saw the beginning of MIMO research, though most of it was concerned with multi-channel systems and interference. The 1970s research laid the groundwork for the 1980s theory of cross-coupled networks, which was crucial for developing the first MIMO systems. Basic beam switching and signal propagation were accessible by the 1990s, but processing power constraints prevented further development. 
 Early work on MIMO systems started in the early 1990s, as processing power increased. The primary goal of these studies was to reduce signal degradation by employing MIMO systems in multi-path propagation. As processing power improved, MIMO systems were modified to take advantage of additional signal paths to carry more data while improving signal quality.
 
 Arogyaswami Paulraj and Thomas Kailath were the ones who first proposed spatial multiplexing, and they were granted a patent for the technology in 1994. However, Bell Labs was the one who used V-BLAST in 1998 to introduce the technology to the public.
 
 ## How is MIMO Integrated Into the 5G Network?
-MIMO plays a crucial role in determining the direction of connectivity as the world moves towards 5G development. 5G networks use Massive MIMO, an advanced MIMO configuration that uses multiple antennas to serve multiple users simultaneously. For applications like augmented reality and the Internet of Things (IoT), this leads to previously unknown data speeds and low-latency communications. For optimal performance, 5G modems typically include a 4×4 MIMO configuration.
+MIMO plays a crucial role in determining the direction of connectivity as the world moves towards 5G development. 5G networks use Massive MIMO, an advanced MIMO configuration that uses multiple antennas to serve multiple users. For applications like augmented reality and the Internet of Things (IoT), this leads to previously unknown data speeds and low-latency communications. For optimal performance, 5G modems typically include a 4×4 MIMO configuration.
+
 ## How MIMO Technology Improves Data in 5G Network
 The increasing variety of mobile applications has created a need for gigabit data rates to serve users in high and low-mobility scenarios. MIMO antennas are replacing the conventional single antennas found in mobile devices to meet this requirement. Mobile devices can provide improved quality of service, high data rates, capacity, uninterrupted signalling, and enhanced spectral efficiency by putting MIMO technology into practice. 
 
 Some of the benefits of MIMO are listed below:
 
-* **Higher data rates:** With MIMO technology, multiple data streams can be transmitted simultaneously over the same frequency band, allowing for higher data rates than with traditional single-input, single-output systems. The system's overall throughput increases with the number of MIMO layers.
+* **Higher data rates:** With MIMO technology, multiple data streams can be transmitted over the same frequency band, allowing for higher data rates than with traditional single-input, single-output systems. The system's overall throughput increases with the number of MIMO layers.
 
 * **Enhanced signal quality:** By lessening the effects of noise, interference, and fading, MIMO technology helps to enhance signal quality. Due to the wide beamwidth of base station antennas, SISO (single input, single output) causes a single stream of data to be transmitted between the transmitter and the receiver, increasing interference and fading effects at the coverage boundary. In contrast, MIMO, or massive MIMO, at the base station antenna produces a more directed beam in 5G, improving coverage and reducing interference at the coverage boundary.
 
-* **Enhanced coverage and range:** By enhancing link quality and lowering the probability of signal dropouts, MIMO technology can increase the coverage and range of wireless networks. A larger MIMO array or massive MIMO can produce a more directed beam, increasing coverage area compared to a traditional SISO system.   
+* **Enhanced coverage and range:** By enhancing link quality and lowering the probability of signal dropouts, MIMO technology can increase the coverage and range of wireless networks. A larger MIMO array or massive MIMO can produce a more directed beam, increasing coverage area compared to a traditional SISO system. 
 
 * **Improved spectral efficiency:** MIMO technology makes it possible to use the radio spectrum available more efficiently by improving spectral efficiency. Multiple data streams are sent or received simultaneously to accomplish this.
 
 * **Compatibility with current standards:** MIMO technology can be seamlessly integrated into current wireless networks without requiring significant modifications to the infrastructure because it is retrogradely compatible with current wireless standards.
 
 ## What are the Limitations of MIMO Technology?
-While MIMO technology offers numerous benefits for wireless communication, including enhanced spectral efficiency, higher data rates, and increased dependability, its application in real-world wireless networks is hindered by several problems. Some of the notable challenges are:
+MIMO technology offers numerous benefits for wireless communication, including enhanced spectral efficiency, higher data rates, and increased dependability. However, its application in real-world wireless networks is limited by several problems.
+
+Some of the notable challenges are:
 
 * **Mobility challenges:** MIMO systems may face challenges in highly mobile environments, like data transmitted between vehicles. Sudden changes in channel conditions may affect MIMO's ability to use spatial diversity efficiently.
 
-* **Spatial multiplexing limitations:** One important aspect of MIMO is spatial multiplexing, which enables the simultaneous transmission of multiple data streams. Nevertheless, the achievable gains may be lessened when there is a high channel correlation or no line of sight.
+* **Spatial multiplexing limitations:** One important aspect of MIMO is spatial multiplexing, which enables the transmission of multiple data streams. Nevertheless, the achievable gains may be lessened when there is a high channel correlation or no line of sight.
 
 * **Hardware complexity and cost:** Using multiple antennas and radio chains in MIMO implementation increases the complexity and cost of hardware. The deployment cost of MIMO systems may increase due to the requirement for extra hardware, such as multiple antennas and RF chains.
 
 * **Interference and crosstalk:** When there are a lot of devices around, MIMO systems are susceptible to interference and crosstalk between multiple antennas. Maintaining the performance benefits linked to MIMO becomes dependent on managing interference.
 
-* **Regulatory and spectrum restrictions:** In certain areas, the effective deployment of MIMO may be hindered by regulations governing specific frequency bands or power levels. Spectrum constraints may have an impact on MIMO systems' scalability.
-Energy consumption: MIMO systems can use more energy due to increased complexity and computational demands, especially in battery-powered devices.
+* **Regulatory and spectrum restrictions:** In some regions, laws controlling specific frequency bands or power levels may make it more difficult to implement MIMO technology. Spectrum constraints may have an impact on MIMO systems' scalability.
+
+* **Energy consumption:** MIMO systems can use more energy due to increased complexity and computational demands, especially in battery-powered devices.
 
 ## What is the Future of MIMO?
-A significant change is currently occurring in wireless communication technology. Innovative technology known as massive MIMO expands on the traditional MIMO technique, which uses multiple antennas at the transmitter and receiver to enhance communication efficiency. However, Massive MIMO goes one step further by utilising a notably higher quantity of antennas at the base station to attain previously unheard-of reliability and data rates. 
+A significant change is currently happening in wireless communication technology. Innovative technology known as massive MIMO expands on the traditional MIMO technique, which uses multiple antennas at the transmitter and receiver to enhance communication efficiency. However, Massive MIMO goes one step further by using a notably higher quantity of antennas at the base station to attain previously unheard-of reliability and data rates. The successful application of massive MIMO technology in 5G and other networks shows how beneficial, adaptable, and extensible it has proven to be. 
 
-The successful application of massive MIMO technology in 5G and other networks shows how beneficial, integrable, and extensible it has proven to be. Furthermore, several revolutionary trends and evolutionary traits for massive MIMO have progressively surfaced in recent years, and these are anticipated to fundamentally alter the architecture of 6G wireless networks and systems in the future. More innovative technologies, architectures, and strategies, such as intelligent omni-surfaces (IOSs) and intelligent reflecting surfaces (IRSs), artificial intelligence (AI), THz communications, and cell-free architecture, will enable and improve the functions and performance of future massive MIMO systems. Massive MIMO will also lead to the emergence and success of a wider range of vertical applications, including remote sensing, vehicular communications, non-terrestrial communications, wireless localisation and sensing, and interplanetary communications.
+Furthermore, several revolutionary trends and evolutionary traits for massive MIMO have progressively surfaced in recent years, and these are expected to change the design of 6G wireless networks and systems in the future. Future massive MIMO systems will benefit from more innovative technologies, designs, and strategies, including intelligent omni-surfaces (IOSs) and intelligent reflecting surfaces (IRSs), artificial intelligence (AI), THz communications, and cell-free architecture.  Massive MIMO will also lead to the emergence and success of a wider range of vertical applications, including remote sensing, vehicular communications, non-terrestrial communications, wireless localisation and sensing, and interplanetary communications.
 
 ## Reference
 Lemayian, Joel & Hamamreh, Jehad. (2020). Massive MIMO Channel Prediction Using Recurrent Neural Networks. 1. 10.46470/03d8ffbd.80623473. 
