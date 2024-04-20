@@ -1,4 +1,4 @@
-# Table of Content
+### # Table of Content
 1. [What is MIMO?](#what-is-mimo)
 1. [History and Evolution of MIMO](#history-and-evolution-of-mimo)
 1. [How is MIMO Integrated Into the 5G Network?](#how-is-mimo-integrated-into-the-5g-network)
@@ -9,7 +9,7 @@
 ## What is MIMO?
 MIMO is a wireless technology that uses multiple antennas at the source (the transmitter) and the destination (the receiver). By allowing data to follow multiple signal paths at once, the antennas at each end of the communications circuit are combined to reduce errors, maximise data speed, and increase the capacity of radio transmissions.
 
-Using the same frequency channel, MIMO splits a single data stream into multiple distinct streams simultaneously modulated and transmitted via distinct radio-antenna chains. This innovative technique uses environmental structures and multipath signal reflections to improve radio transmission performance, rather than adversely affecting "multipath interference."
+MIMO divides a single data stream into multiple streams, modulated and transmitted via separate radio-antenna chains on the same frequency channel.  This innovative technique uses environmental structures and multipath signal reflections to improve radio transmission performance, rather than adversely affecting "multipath interference."
 
 Multiple versions of the same signal are produced to increase the error rate and signal-to-noise ratio. This gives the data more chances to reach the receiving antenna, unaffected by fading. MIMO reduces congestion and improves connection stability by increasing the capacity of radio frequency (RF) systems.
 * **Multiple-Input:** Refers to multiple antennas at the transmitter (a base station or a wireless router). These antennae can transmit several data streams at once.
