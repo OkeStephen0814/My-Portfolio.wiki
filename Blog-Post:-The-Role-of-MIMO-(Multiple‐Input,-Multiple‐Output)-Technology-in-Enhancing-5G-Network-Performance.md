@@ -22,7 +22,7 @@ Multiple versions of the same signal are produced to increase the error rate and
 
 
 ## History and Evolution of MIMO
-The history and development of MIMO technology in wireless networks span several decades. MIMO research began in the 1970s, with a large part of it focused on multi-channel systems and interference. The 1970s research laid the groundwork for the 1980s theory of cross-coupled networks, which was crucial for developing the first MIMO systems. Basic beam switching and signal propagation were accessible by the 1990s, but processing power constraints prevented further development. 
+The history and development of MIMO technology in wireless networks span several decades. MIMO research began in the 1970s, with a large part of it focused on multi-channel systems and interference. The 1970s research laid the groundwork for the 1980s theory of cross-coupled networks, which was essential for developing the first MIMO systems. Basic beam switching and signal propagation were accessible by the 1990s, but processing power constraints prevented further development. 
 In the early 1990s, as processing power increased, work on MIMO systems began. The primary goal of these studies was to reduce signal degradation by using MIMO systems in multi-path propagation. As processing power improved, MIMO systems were modified to take advantage of additional signal paths to carry more data while improving signal quality.
 
 Arogyaswami Paulraj and Thomas Kailath were the ones who first proposed spatial multiplexing, and they were granted a patent for the technology in 1994. However, Bell Labs was the one who used V-BLAST in 1998 to introduce the technology to the public.
