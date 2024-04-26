@@ -1,6 +1,6 @@
 Hello! My name is Stephen. Welcome to my technical writing portfolio.
 
-Here you will find samples of my work, which includes infographics, diagrams, and writing tailored towards different audiences.
+Here you will find samples of my work, which includes infographics, diagrams, and writing tailored towards different audience.
 
 ## Table of Content
 1. [Infographic: Hardware and Software Maintenance](https://github.com/OkeStephen0814/My-Portfolio/wiki/Infographic:-Hardware-and-Software-Maintenance)
