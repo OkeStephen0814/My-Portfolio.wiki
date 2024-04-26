@@ -46,7 +46,7 @@ Some of the benefits of MIMO are listed below:
 * **Compatibility with current standards:** MIMO technology can be seamlessly integrated into current wireless networks without requiring significant changes to the infrastructure because it is retrogradely compatible with current wireless standards.
 
 ## What are the Limitations of MIMO Technology?
-MIMO technology offers numerous benefits for wireless communication. However, its application can be limited by several problems.
+MIMO technology offers numerous benefits for wireless communication. However, its application can be limited by several factors.
 
 Some of the notable challenges are:
 
