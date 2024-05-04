@@ -7,7 +7,7 @@ Here you will find samples of my work, which includes infographics, diagrams, an
 * [A Quick Start Guide: Table Creation in Google Docs](https://github.com/OkeStephen0814/My-Portfolio/wiki/A-Quick-Start-Guide:-Table-Creation-in-Google-Docs)
 * [Blog Post: The Role of MIMO (Multiple‐Input, Multiple‐Output) Technology in Enhancing 5G Network Performance](https://github.com/OkeStephen0814/My-Portfolio/wiki/Blog-Post:-The-Role-of-MIMO-(Multiple%E2%80%90Input,-Multiple%E2%80%90Output)-Technology-in-Enhancing-5G-Network-Performance#what-is-the-future-of-mimo)
 * [Infographic: Troubleshooting User Error](https://github.com/OkeStephen0814/My-Portfolio/wiki/Infographic:-Troubleshooting-User-Error)
-* [MICROCOPY](https://github.com/OkeStephen0814/My-Portfolio/wiki/MICROCOPY)
+* [Microcopy](https://github.com/OkeStephen0814/My-Portfolio/wiki/MICROCOPY)
 
 ## Contact Me
 * [Okestephen0814@gmail.com](mailto:Okestephen0814@gmail.com)
