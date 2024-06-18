@@ -1,3 +1,3 @@
 ### Invalid Promo Code Microcopy
 
-![Microcopy](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/cd4cc612-75dd-4848-81e2-6cd7858880ba)
+![Microcopy (1)](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/df2eb832-d183-4600-8a76-8a87b53d53a6)
