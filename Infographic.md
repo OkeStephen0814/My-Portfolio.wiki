@@ -4,3 +4,6 @@
 
 ## Hardware and Software Maintenance
 ![Hardware and Software Maintenance (4)](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/c4493346-5382-47b7-bf1e-0fe01af09959)
+
+## Project Management Stages
+![Project management phases](https://github.com/user-attachments/assets/fa500153-8b3c-4779-a0ca-8f466744ba38)
