@@ -25,5 +25,7 @@ To create a new design file, click the _**New design file**_ option at the top o
 
 ![Zight 2024-7-27 at 3 06 45 PM](https://github.com/user-attachments/assets/8ad1f2f0-0bd0-4b36-b23d-ebc682250343)
 
+## Parts of a Design File
+
 
 
