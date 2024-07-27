@@ -3,8 +3,10 @@
 Figma is a popular design tool for creating interfaces, brand logos, and collaboration among designers. 
 
 ## How to create a Figma account
-1. Go to the Figma website at [Figma](https://www.figma.com/)
-1. Click the Get Started for a free button at the top right corner.
+1. Go to the Figma website at [Figma](https://www.figma.com/).
+1. Click the _**Get Started for free**_ button at the top right corner.
     ![Zight 2024-7-27 at 1 15 06 PM](https://github.com/user-attachments/assets/992fa68e-e503-4d3b-900e-e881960e4e2c)
-1. Enter your username and password or use a Google account
-![Zight 2024-7-27 at 1 25 31 PM](https://github.com/user-attachments/assets/dec864ee-39e2-4a4c-a96e-e0f3a52baf99)
+1. Enter your Email and password or use a Google account.
+1. Click the _**Create account**_ button to create your account.
+    ![Zight 2024-7-27 at 1 25 31 PM](https://github.com/user-attachments/assets/b806534f-f7f3-4883-9de7-f62aaa4cf684)
+1. Click the link sent to your Email to verify to complete your account setup.
