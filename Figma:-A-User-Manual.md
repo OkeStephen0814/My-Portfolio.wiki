@@ -10,3 +10,5 @@ Figma is a popular design tool for creating interfaces, brand logos, and collabo
 1. Click the _**Create account**_ button to finish creating your account.
     ![Zight 2024-7-27 at 1 25 31 PM](https://github.com/user-attachments/assets/b806534f-f7f3-4883-9de7-f62aaa4cf684)
 1. Check your Email, and click the link to verify and complete your account setup.
+## Figma community
+## How to create a design page
