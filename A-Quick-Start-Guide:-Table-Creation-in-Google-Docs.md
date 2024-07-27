@@ -3,7 +3,7 @@
 
 # Table of Content
 1. [What is Google Docs](#what-is-google-docs)
-1. [Table Creation](#table-creation)
+1. [Table Creation in Google Docs](#table-creation-in-google-docs)
 ## What is Google Docs?
 Google Docs is a cloud-based word-processing application created by Google that allows users to create, edit, and save documents online, making collaboration and document sharing easier.
 
