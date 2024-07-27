@@ -68,5 +68,5 @@ Massive MIMO builds on the traditional MIMO technique, which uses multiple anten
 Furthermore, several trends and advanced features of massive MIMO have surfaced in recent years, and these are expected to change the design of 6G wireless networks and systems in the future. Future massive MIMO systems will benefit from more innovative technologies, designs, and strategies, including intelligent omni-surfaces (IOSs) and intelligent reflecting surfaces (IRSs), artificial intelligence (AI), THz communications, and cell-free architecture.  Massive MIMO will also lead to the emergence and success of a wider range of vertical applications, including remote sensing, vehicular communications, non-terrestrial communications, wireless localisation and sensing, and interplanetary communications.
 
 ## Reference
-Lemayian, Joel & Hamamreh, Jehad. (2020). Massive MIMO Channel Prediction Using Recurrent Neural Networks. 1. 10.46470/03d8ffbd.80623473. 
+[Lemayian, Joel & Hamamreh, Jehad. (2020). Massive MIMO Channel Prediction Using Recurrent Neural Networks.](https://www.researchgate.net/publication/343632638_Massive_MIMO_Channel_Prediction_Using_Recurrent_Neural_Networks)
 
