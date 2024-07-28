@@ -21,6 +21,8 @@ Figma Community is a forum where users can share, discover, and collaborate on d
 ![Zight 2024-7-27 at 3 10 14 PM](https://github.com/user-attachments/assets/37abd7ac-6f93-451e-a7cf-dbf8ec9f76ce)
 
 ## How to Create a Design File
+Figma design files are where you can bring your design ideas to life as interfaces. These files have the basic functionalities to create designs and collaborate with other users.
+
 To create a new design file, click the _**New design file**_ option at the top of the files page.
 
 ![Zight 2024-7-27 at 3 06 45 PM](https://github.com/user-attachments/assets/8ad1f2f0-0bd0-4b36-b23d-ebc682250343)
