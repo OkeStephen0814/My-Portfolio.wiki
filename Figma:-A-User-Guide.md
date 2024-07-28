@@ -1,4 +1,4 @@
-This guide is a beginner's resource for learning Figma, an effective and collaborative tool for creating responsive and interactive designs. Whether you're a designer, UX writer, or developer, Figma has everything you need to bring your digital projects to life. This guide covers basic topics to assist you in getting started and becoming proficient in Figma.
+This guide is a beginner's resource for learning Figma, an effective and collaborative tool for creating responsive and interactive designs. Whether you're a designer, UX writer, or developer, Figma has everything you need to bring your ideas to life. This guide covers basic topics to assist you in getting started and becoming proficient in Figma.
 
 ## What is Figma?
 Figma is a popular design tool for creating interfaces, brand logos, and collaboration among users. 
