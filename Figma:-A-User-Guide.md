@@ -26,21 +26,27 @@ To create a new design file, click the _**New design file**_ option at the top o
 ![Zight 2024-7-27 at 3 06 45 PM](https://github.com/user-attachments/assets/8ad1f2f0-0bd0-4b36-b23d-ebc682250343)
 
 ## Regions in a Design File
-#### 1. The Left Sidebar
+### 1. The Left Sidebar
 ![Zight 2024-7-27 at 10 57 45 PM](https://github.com/user-attachments/assets/20fc0a60-cfa5-4188-87ad-f3dcc7dae21b)
 
-#### 2. The Right Sidebar
+### 2. The Right Sidebar
+The right sidebar allows you to access additional information about your design file, edit, export, present, and share it for collaboration. 
 
 ![Zight 2024-7-27 at 11 06 43 PM](https://github.com/user-attachments/assets/6c353573-ac8c-49c9-b021-cd3db1bc3644)
 
-#### 3. The Toolbar
+You can view and edit the properties of any layer in the right sidebar by selecting it.
+
+![Zight 2024-7-28 at 8 01 49 PM](https://github.com/user-attachments/assets/818a2a64-166b-424e-8fad-c4d0f227daa5)
+
+### 3. The Toolbar
 The toolbar is at the bottom of the design files and includes all the basic design tools you need. It contains tools for selecting objects, moving around the canvas, creating frames, shapes, text, comments, and other actions.
 
 ![Zight 2024-7-27 at 11 08 45 PM](https://github.com/user-attachments/assets/b93aa154-cef4-4ad1-83cd-5716c34f4e49)
 
-#### 4. The Canvas
+### 4. The Canvas
 The canvas is a big space in the design file where you create your designs by placing and organizing different layers. 
 
 ![Zight 2024-7-27 at 11 12 51 PM](https://github.com/user-attachments/assets/484efbd7-8a1d-4941-ab75-4d6cbb87daba)
+
 
 
