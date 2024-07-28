@@ -27,7 +27,8 @@ To create a new design file, click the _**New design file**_ option at the top o
 
 ![Zight 2024-7-27 at 3 06 45 PM](https://github.com/user-attachments/assets/8ad1f2f0-0bd0-4b36-b23d-ebc682250343)
 
-## Regions in a Design File
+## Parts of a Design File
+The Figma design files have four parts: a left sidebar, a right sidebar, a toolbar and the canvas. 
 ### 1. The Left Sidebar
 ![Zight 2024-7-27 at 10 57 45 PM](https://github.com/user-attachments/assets/20fc0a60-cfa5-4188-87ad-f3dcc7dae21b)
 
