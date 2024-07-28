@@ -1,3 +1,5 @@
+> Disclaimer: This is an example of a user guide for my portfolio. This is only for illustration; I don't have any affiliation with Figma. As of July 31, 2024, the information in this guide may be incorrect or outdated.
+
 This guide is a beginner's resource for learning Figma, an effective and collaborative tool for creating responsive and interactive designs. Whether you're a designer, UX writer, or developer, Figma has everything you need to bring your ideas to life. This guide covers basic topics to assist you in getting started and becoming proficient in Figma.
 
 ## What is Figma?
