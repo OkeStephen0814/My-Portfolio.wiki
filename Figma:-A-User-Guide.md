@@ -33,12 +33,13 @@ To create a new design file, click the _**New design file**_ option at the top o
 ![Zight 2024-7-27 at 11 06 43 PM](https://github.com/user-attachments/assets/6c353573-ac8c-49c9-b021-cd3db1bc3644)
 
 ### 3. The Toolbar
-
 The toolbar is at the bottom of the design files and includes all the basic design tools you need. It contains tools for selecting objects, moving around the canvas, creating frames, shapes, text, comments, and other actions.
 
 ![Zight 2024-7-27 at 11 08 45 PM](https://github.com/user-attachments/assets/b93aa154-cef4-4ad1-83cd-5716c34f4e49)
 
-### 4. The Canva
+### 4. The Canvas
+The canvas is a big space in the design file where you create your designs by placing and organizing different layers. 
+
 ![Zight 2024-7-27 at 11 12 51 PM](https://github.com/user-attachments/assets/484efbd7-8a1d-4941-ab75-4d6cbb87daba)
 
 
