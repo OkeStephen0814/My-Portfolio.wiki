@@ -1,4 +1,4 @@
-> Disclaimer: This is an example of software documentation and help content from My Portfolio's GitHub Wiki. I have no affiliation with Google. This is only for illustration purposes. As of April 11, 2024, the information in this guide may be incorrect or outdated.
+> Disclaimer: This is an example of software documentation and help content for my portfolio. This is only for illustration; I don't have any affiliation with Google. As of April 11, 2024, the information in this guide may be incorrect or outdated.
 
 
 # Table of Content
