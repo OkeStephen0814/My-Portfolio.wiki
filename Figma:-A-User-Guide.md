@@ -30,6 +30,7 @@ To create a new design file, click the _**New design file**_ option at the top o
 ![Zight 2024-7-27 at 10 57 45 PM](https://github.com/user-attachments/assets/20fc0a60-cfa5-4188-87ad-f3dcc7dae21b)
 
 #### 2. The Right Sidebar
+
 ![Zight 2024-7-27 at 11 06 43 PM](https://github.com/user-attachments/assets/6c353573-ac8c-49c9-b021-cd3db1bc3644)
 
 #### 3. The Toolbar
