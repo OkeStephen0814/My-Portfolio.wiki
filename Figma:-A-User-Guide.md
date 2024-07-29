@@ -54,6 +54,7 @@ The canvas is a big space in the design file where you create your designs by pl
 
 ![Zight 2024-7-27 at 11 12 51 PM](https://github.com/user-attachments/assets/484efbd7-8a1d-4941-ab75-4d6cbb87daba)
 
+## Prototyping and Interactions
 ## Collaboration and Sharing
 
 
