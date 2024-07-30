@@ -51,7 +51,7 @@ The right sidebar allows you to access additional information about your design 
 
 ![Zight 2024-7-27 at 11 06 43 PM](https://github.com/user-attachments/assets/6c353573-ac8c-49c9-b021-cd3db1bc3644)
 
-You can view and edit the properties of any layer in the right sidebar by selecting it.
+You can view and edit the properties of any layer like its position on the canvas, layout, colour, text properties, or effects like shadows in the right sidebar by selecting it.
 
 ![Zight 2024-7-28 at 8 01 49 PM](https://github.com/user-attachments/assets/818a2a64-166b-424e-8fad-c4d0f227daa5)
 
