@@ -32,8 +32,15 @@ To create a new design file, click the _**New design file**_ option at the top o
 
 ## Parts of a Design File
 The Figma design files have four parts: a left sidebar, a right sidebar, a toolbar and the canvas. 
+
 ### 1. The Left Sidebar
+The left sidebar contains all your design features, including layers, pages, assets and where you can perform certain actions in your design file.
+
 ![Zight 2024-7-27 at 10 57 45 PM](https://github.com/user-attachments/assets/20fc0a60-cfa5-4188-87ad-f3dcc7dae21b)
+
+To perfrom other actions, settings and preferences, click the Figma logo in the left sidebar.
+
+![Zight 2024-7-30 at 3 55 57 PM](https://github.com/user-attachments/assets/74038b8c-9252-4ba9-92fc-b361da54b077)
 
 ### 2. The Right Sidebar
 The right sidebar allows you to access additional information about your design file, edit, export, present, and share it for collaboration. 
