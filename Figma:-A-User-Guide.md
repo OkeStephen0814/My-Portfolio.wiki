@@ -75,6 +75,6 @@ To share your design file for collaboration, click the share button in the top r
 
 ![Zight 2024-7-30 at 5 25 40 PM](https://github.com/user-attachments/assets/9faba12d-c95a-4ed7-ad59-b5057883a1fa)
 
-Enter the email addresses of anyone who wants to have access to the design file. You can also share the link to the design file by copying it. You can also set the permission level for each collaborator, such as _**can view**_ or _**can edit**_.
+In the popup menu, you can invite other collaborators to the design file by entering their email addresses or names. You can also share the link to the design file by copying it and sending it to the collaborator. You can also set each collaborator's permission level, such as _**can view**_ or _**can edit**_.
 
 ![Zight 2024-7-30 at 5 52 09 PM (1)](https://github.com/user-attachments/assets/9c54bef1-1ccf-45ef-b738-04bb2c20d179)
