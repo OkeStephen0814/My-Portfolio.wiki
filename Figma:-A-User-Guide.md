@@ -38,11 +38,11 @@ The left sidebar contains all your design features, including layers, pages, ass
 
 ![Zight 2024-7-27 at 10 57 45 PM](https://github.com/user-attachments/assets/20fc0a60-cfa5-4188-87ad-f3dcc7dae21b)
 
-To hide the left and right sidebar, click the Minimize UI icon in the top left corner of the left sidebar
+To hide the left and right sidebar, click the Minimize UI icon in the top right corner of the left sidebar
 
 ![Zight 2024-7-30 at 4 03 34 PM](https://github.com/user-attachments/assets/27aa788e-61e2-4987-8c39-98be16c6ec40)
 
-Click the Figma logo in the top left corner of the left sidebar to perform other actions, settings, and preferences.
+Click the Figma icon in the top left corner of the left sidebar to perform other actions, settings, and preferences.
 
 ![Zight 2024-7-30 at 3 55 57 PM](https://github.com/user-attachments/assets/74038b8c-9252-4ba9-92fc-b361da54b077)
 
