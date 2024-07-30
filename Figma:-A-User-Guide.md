@@ -67,6 +67,7 @@ The canvas is a big space in the design file where you create your designs by pl
 
 ## Prototyping and Interactions
 
+![Zight 2024-7-30 at 7 54 22 PM](https://github.com/user-attachments/assets/e444f5de-d98a-427b-af35-b560495ffe01)
 
 ## Collaboration and Sharing
 Collaboration and sharing allow you to publish your design file to the Figma community and collaborate with other Figma users, design teams, clients, and stakeholders.
