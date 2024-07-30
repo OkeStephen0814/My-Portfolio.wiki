@@ -71,10 +71,12 @@ The canvas is a big space in the design file where you create your designs by pl
 ## Collaboration and Sharing
 Collaboration and sharing allow you to publish your design file to the Figma community and collaborate with other Figma users, design teams, clients, and stakeholders.
 
-To share your design file for collaboration, click the share button in the top right corner of the right sidebar
+To share your design file for collaboration, click the share button in the top right corner of the right sidebar.
 
 ![Zight 2024-7-30 at 5 25 40 PM](https://github.com/user-attachments/assets/9faba12d-c95a-4ed7-ad59-b5057883a1fa)
 
+Enter the email addresses of anyone who wants to have access to the design file. You can also share the link to the design file by copying it. You can also set the permission level for each collaborator, such as _**can view**_ or _**can edit**_.
 
+![Zight 2024-7-30 at 5 52 09 PM](https://github.com/user-attachments/assets/2d9fe0cf-1ad3-4a9d-8107-b121af97e365)
 
 
