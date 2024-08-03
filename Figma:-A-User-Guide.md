@@ -6,7 +6,7 @@ This guide is a beginner's resource for learning Figma, an effective and collabo
 Figma is a popular design tool for creating interfaces, brand logos, and collaboration among users. 
 
 ## Steps to Install Figma
-1. Go to the Figma website 
+1. Go to the Figma website at https://www.figma.com/downloads/
 1. Select and download the version for your device
 1. Follow the instructions to complete the installation 
 
