@@ -28,7 +28,7 @@ Figma is a popular design tool for creating interfaces, brand logos, and collabo
     ![Zight 2024-7-27 at 1 15 06 PM](https://github.com/user-attachments/assets/992fa68e-e503-4d3b-900e-e881960e4e2c)
 
 1. Enter your Email and password or use a Google account.
-1. Click the _**Create account**_ button to finish creating your account.
+1. Click the _**"Create account"**_ button to finish creating your account.
 
     ![Zight 2024-7-27 at 1 25 31 PM](https://github.com/user-attachments/assets/b806534f-f7f3-4883-9de7-f62aaa4cf684)
 
