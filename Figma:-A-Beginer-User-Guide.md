@@ -2,6 +2,17 @@
 
 This guide is a beginner's resource for learning Figma, an effective and collaborative tool for creating responsive and interactive designs. Whether you're a designer, UX writer, or developer, Figma has everything you need to bring your ideas to life. This guide covers basic topics to assist you in getting started and becoming proficient in Figma.
 
+# Table of Contents
+1. [What is Figma?](#what-is-figma)
+1. [Steps to Install Figma](#steps-to-install-figma)
+1. [How to Create a Figma Account](#how-to-create-a-figma-account)
+1. [Figma Community](#figma-community)
+1. [How to Create a Design File](#how-to-create-a-design-file)
+1. [Parts of a Design File](#parts-of-a-design-file)
+1. [Prototyping and Interactions](#prototyping-and-interactions)
+1. [Collaboration and Sharing](#collaboration-and-sharing)
+1. [Conclusion](#conclusion)
+
 ## What is Figma?
 Figma is a popular design tool for creating interfaces, brand logos, and collaboration among users. 
 
@@ -24,7 +35,7 @@ Figma is a popular design tool for creating interfaces, brand logos, and collabo
 1. Check your Email, and click the link to verify and complete your account setup.
 
 ## Figma Community
-Figma community is a forum where users can share, discover, and collaborate on design resources and files. To access the Figma community, click the _**Explore Community**_ button in the lower left corner of the files page.
+The Figma community is a forum where users can share, discover, and collaborate on design resources and files. To access the Figma community, click the _**Explore Community**_ button in the lower left corner of the files page.
 
 ![Zight 2024-7-27 at 3 10 14 PM](https://github.com/user-attachments/assets/37abd7ac-6f93-451e-a7cf-dbf8ec9f76ce)
 
