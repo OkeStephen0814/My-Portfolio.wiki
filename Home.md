@@ -8,9 +8,10 @@ Here you will find samples of my work, including infographics, diagrams, and wri
 * [Infographic](https://github.com/OkeStephen0814/My-Portfolio/wiki/Infographic)
 * [Microcopy](https://github.com/OkeStephen0814/My-Portfolio/wiki/MICROCOPY)
 
+## Writing Blog
+* [Hashnode](https://stephen08.hashnode.dev/)
+
 ## Contact Me
 * [Okestephen0814@gmail.com](mailto:Okestephen0814@gmail.com)
 * [LinkedIn](https://www.linkedin.com/in/oke-stephen-anuoluwa-01672722a/)
 
-## Writing Blog
-* [Hashnode](https://stephen08.hashnode.dev/)
