@@ -35,14 +35,14 @@ Figma is a popular design tool for creating interfaces, brand logos, and collabo
 1. Check your Email, and click the link to verify and complete your account setup.
 
 ## Figma Community
-The Figma community is a forum where users can share, discover, and collaborate on design resources and files. To access the Figma community, click the _**Explore Community**_ button in the lower left corner of the files page.
+The Figma community is a forum where users can share, discover, and collaborate on design resources and files. To access the Figma community, click the _**"Explore Community"**_ button in the lower left corner of the files page.
 
 ![Zight 2024-7-27 at 3 10 14 PM](https://github.com/user-attachments/assets/37abd7ac-6f93-451e-a7cf-dbf8ec9f76ce)
 
 ## How to Create a Design File
-Figma design files are where you can bring your design ideas to life as interfaces. These files have the basic functionalities to create designs and collaborate with other users.
+You can bring your design ideas to life as interfaces in Figma design files. These files have the basic functionalities to create designs and collaborate with other users.
 
-To create a new design file, click the _**New design file**_ option at the top of the files page.
+To create a new design file, click the _**"New design file"**_ option at the top of the files page.
 
 ![Zight 2024-7-27 at 3 06 45 PM](https://github.com/user-attachments/assets/8ad1f2f0-0bd0-4b36-b23d-ebc682250343)
 
@@ -93,7 +93,7 @@ To share your design file for collaboration, click the share button in the top r
 
 ![Zight 2024-7-30 at 5 25 40 PM](https://github.com/user-attachments/assets/9faba12d-c95a-4ed7-ad59-b5057883a1fa)
 
-In the popup menu, you can invite other collaborators to the design file by entering their email addresses or names. You can also share the link to the design file by copying it and sending it to the collaborator. You can also set each collaborator's permission level, such as _**can view**_ or _**can edit**_.
+In the popup menu, you can invite other collaborators to the design file by entering their email addresses or names. You can also share the link to the design file by copying it and sending it to the collaborator. You can also set each collaborator's permission level, such as _**"can view"**_ or _**can edit**_.
 
 ![Zight 2024-7-30 at 5 52 09 PM](https://github.com/user-attachments/assets/4a8d3e24-0367-4601-a016-b4f25199e9ce)
 
