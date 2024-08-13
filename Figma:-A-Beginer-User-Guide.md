@@ -4,7 +4,7 @@ This guide is a beginner's resource for learning Figma, an effective and collabo
 
 # Table of Contents
 1. [What is Figma?](#what-is-figma)
-1. [Steps to Install Figma](#steps-to-install-figma)
+1. [Figma Installation](#figma-installation)
 1. [How to Create a Figma Account](#how-to-create-a-figma-account)
 1. [Figma Community](#figma-community)
 1. [How to Create a Design File](#how-to-create-a-design-file)
