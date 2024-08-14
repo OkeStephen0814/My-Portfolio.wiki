@@ -98,9 +98,10 @@ https://github.com/user-attachments/assets/c6a99b6b-acc9-45a1-bd13-6df3cba55ccd
 
 ### Create Connections
 To create a connection between layers, 
-1. Select the layer you want to start your connection
-1. Click the + icon 
-1. Drag it to another layer 
+1. Hover over or Select the layer you want to start your connection
+1. Click the blue circle
+1. Drag it to another layer
+1. The first layer becomes the flow's starting point if there is no previous connection
 
 https://github.com/user-attachments/assets/79f55b1a-e784-463f-8e69-2c416f8b0306
 
