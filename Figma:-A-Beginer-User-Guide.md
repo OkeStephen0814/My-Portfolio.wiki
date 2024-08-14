@@ -13,15 +13,15 @@ This guide is a beginner's resource for learning Figma, an effective and collabo
 1. [Collaboration and Sharing](#collaboration-and-sharing)
 1. [Conclusion](#conclusion)
 
-## What is Figma?
+# What is Figma?
 Figma is a popular design tool for creating interfaces, brand logos, and collaboration among users. 
 
-## Figma Installation
+# Figma Installation
 1. Go to the Figma website at https://www.figma.com/downloads/
 1. Select and download the version for your device
 1. Follow the instructions to complete the installation 
 
-## How to Create a Figma Account
+# How to Create a Figma Account
 1. Go to the Figma website at https://www.figma.com/.
 1. Click the _**"Get started for free"**_ button at the top right corner.
 
@@ -34,12 +34,12 @@ Figma is a popular design tool for creating interfaces, brand logos, and collabo
 
 1. Check your Email, and click the link to verify and complete your account setup.
 
-## Figma Community
+# Figma Community
 The Figma community is a forum where users can share, discover, and collaborate on design resources and files. To access the Figma community, click the _**"Explore Community"**_ button in the lower left corner of the files page.
 
 ![Zight 2024-7-27 at 3 10 14 PM](https://github.com/user-attachments/assets/37abd7ac-6f93-451e-a7cf-dbf8ec9f76ce)
 
-## How to Create a Design File
+# How to Create a Design File
 You can bring your design ideas to life as interfaces in Figma design files. These files have the basic functionalities to create designs and collaborate with other users.
 
 To create a new design file, click the _**"New design file"**_ option at the top of the files page.
@@ -81,7 +81,7 @@ The canvas is a big space in the design file where you create your designs by pl
 
 ![Zight 2024-7-27 at 11 12 51 PM](https://github.com/user-attachments/assets/484efbd7-8a1d-4941-ab75-4d6cbb87daba)
 
-## Prototyping and Interactions
+# Prototyping and Interactions
 Figma's prototyping and interaction features allow you to create interactive flows in your design file by connecting layers.
 
 ![Zight 2024-7-30 at 7 54 22 PM](https://github.com/user-attachments/assets/e444f5de-d98a-427b-af35-b560495ffe01)
@@ -96,7 +96,7 @@ To create a flow starting point, Follow the steps
 
 https://github.com/user-attachments/assets/89a619be-12ef-4978-9795-d2e379783a61   
 
-## Collaboration and Sharing
+# Collaboration and Sharing
 Collaboration and sharing allow you to publish your design file to the Figma community and collaborate with other Figma users, design teams, clients, and stakeholders.
 
 To share your design file for collaboration, click the share button in the top right corner of the right sidebar. A popup menu will appear.
@@ -107,5 +107,5 @@ In the popup menu, you can invite other collaborators to the design file by ente
 
 ![Zight 2024-7-30 at 5 52 09 PM](https://github.com/user-attachments/assets/4a8d3e24-0367-4601-a016-b4f25199e9ce)
 
-## Conclusion
+# Conclusion
 Figma is a design tool that makes creating and collaborating on projects easy. Its user-friendly interface allows users to bring their ideas to life, while its collaboration features ensure that teams can work together seamlessly, no matter where they are. Figma’s cloud-based system means you can access your design files from anywhere, making it convenient for busy professionals. Whether you’re designing websites, apps, or graphics, Figma can help you simplify your design process and improve team communication.
