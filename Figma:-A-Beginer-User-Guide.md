@@ -94,7 +94,7 @@ To create a flow starting point, Follow the steps
 1. Click the _**Add starting point icon**_ (+) next to the flow starting point in the right sidebar to create a starting point
 1. Also, by connecting two frames for the first time on your page, Figma adds a flow starting point.
 
-https://github.com/user-attachments/assets/89a619be-12ef-4978-9795-d2e379783a61   
+https://github.com/user-attachments/assets/c6a99b6b-acc9-45a1-bd13-6df3cba55ccd
 
 ### Create Connections
 
