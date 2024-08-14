@@ -97,8 +97,14 @@ To create a flow starting point, Follow the steps
 https://github.com/user-attachments/assets/c6a99b6b-acc9-45a1-bd13-6df3cba55ccd
 
 ### Create Connections
+To create a connection between layers, 
+1. Select the layer you want to start your connection
+1. Click the + icon 
+1. Drag it to another layer 
 
 https://github.com/user-attachments/assets/79f55b1a-e784-463f-8e69-2c416f8b0306
+
+### Interactions and Animations
 
 # Collaboration and Sharing
 Collaboration and sharing allow you to publish your design file to the Figma community and collaborate with other Figma users, design teams, clients, and stakeholders.
