@@ -86,6 +86,16 @@ Figma's prototyping and interaction features allow you to create interactive flo
 
 ![Zight 2024-7-30 at 7 54 22 PM](https://github.com/user-attachments/assets/e444f5de-d98a-427b-af35-b560495ffe01)
 
+### Flow Starting Point
+A flow is the connection of frames on a page inside your design file. Your design page can have as many flows as you want, and each flow has to have its starting point. 
+
+To create a flow starting point, Follow the steps
+1. Select the starting frame
+1. Click the _**Add starting point icon**_ (+) next to the flow starting point in the right sidebar to create a starting point
+1. Also, by connecting two frames for the first time on your page, Figma adds a flow starting point.
+
+https://github.com/user-attachments/assets/89a619be-12ef-4978-9795-d2e379783a61   
+
 ## Collaboration and Sharing
 Collaboration and sharing allow you to publish your design file to the Figma community and collaborate with other Figma users, design teams, clients, and stakeholders.
 
