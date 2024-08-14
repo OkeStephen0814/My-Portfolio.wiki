@@ -103,7 +103,7 @@ To create a connection between layers,
 1. Drag it to another layer
 1. The first layer becomes the flow's starting point if there is no previous connection
 
-https://github.com/user-attachments/assets/79f55b1a-e784-463f-8e69-2c416f8b0306
+https://github.com/user-attachments/assets/217fcd34-e40f-473b-8d47-0ee6f7e67607
 
 ### Interactions and Animations
 
