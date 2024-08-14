@@ -96,6 +96,8 @@ To create a flow starting point, Follow the steps
 
 https://github.com/user-attachments/assets/89a619be-12ef-4978-9795-d2e379783a61   
 
+### Create Connections
+
 # Collaboration and Sharing
 Collaboration and sharing allow you to publish your design file to the Figma community and collaborate with other Figma users, design teams, clients, and stakeholders.
 
