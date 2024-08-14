@@ -98,6 +98,8 @@ https://github.com/user-attachments/assets/89a619be-12ef-4978-9795-d2e379783a61
 
 ### Create Connections
 
+https://github.com/user-attachments/assets/79f55b1a-e784-463f-8e69-2c416f8b0306
+
 # Collaboration and Sharing
 Collaboration and sharing allow you to publish your design file to the Figma community and collaborate with other Figma users, design teams, clients, and stakeholders.
 
