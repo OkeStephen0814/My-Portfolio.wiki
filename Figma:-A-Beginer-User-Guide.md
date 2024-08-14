@@ -49,7 +49,7 @@ To create a new design file, click the _**"New design file"**_ option at the top
 # Parts of a Design File
 The Figma design files have four parts: a left sidebar, a right sidebar, a toolbar and the canvas. 
 
-### 1. The Left Sidebar
+### The Left Sidebar
 The left sidebar contains all your design features, including layers, pages, assets and where you can perform certain actions in your design file.
 
 ![Zight 2024-7-27 at 10 57 45 PM](https://github.com/user-attachments/assets/20fc0a60-cfa5-4188-87ad-f3dcc7dae21b)
@@ -62,7 +62,7 @@ Click the Figma icon in the top left corner of the left sidebar to perform other
 
 ![Zight 2024-7-30 at 3 55 57 PM](https://github.com/user-attachments/assets/74038b8c-9252-4ba9-92fc-b361da54b077)
 
-### 2. The Right Sidebar
+### The Right Sidebar
 The right sidebar allows you to access additional information about your design file, edit, export, present, and share it for collaboration. 
 
 ![Zight 2024-7-27 at 11 06 43 PM](https://github.com/user-attachments/assets/6c353573-ac8c-49c9-b021-cd3db1bc3644)
@@ -71,12 +71,12 @@ You can view and edit the properties of any layer like its position on the canva
 
 ![Zight 2024-7-28 at 8 01 49 PM](https://github.com/user-attachments/assets/818a2a64-166b-424e-8fad-c4d0f227daa5)
 
-### 3. The Toolbar
+### The Toolbar
 The toolbar is at the bottom of the design files and includes all the basic design tools you need. It contains tools for selecting objects, moving around the canvas, creating frames, shapes, text, comments, and other actions.
 
 ![Zight 2024-7-27 at 11 08 45 PM](https://github.com/user-attachments/assets/b93aa154-cef4-4ad1-83cd-5716c34f4e49)
 
-### 4. The Canvas
+### The Canvas
 The canvas is a big space in the design file where you create your designs by placing and organizing different layers. 
 
 ![Zight 2024-7-27 at 11 12 51 PM](https://github.com/user-attachments/assets/484efbd7-8a1d-4941-ab75-4d6cbb87daba)
