@@ -82,7 +82,7 @@ The canvas is a big space in the design file where you create your designs by pl
 ![Zight 2024-7-27 at 11 12 51 PM](https://github.com/user-attachments/assets/484efbd7-8a1d-4941-ab75-4d6cbb87daba)
 
 # Prototyping and Interactions
-Figma's prototyping and interaction features allow you to create interactive flows in your design file by connecting layers.
+Figma's prototyping and interaction features allow you to create interactive flows in your design file by connecting layers. In this section, you’ll learn how to create a flow starting point, connect layers, create interactions and animations, and adjust the prototype settings.
 
 ![Zight 2024-7-30 at 7 54 22 PM](https://github.com/user-attachments/assets/e444f5de-d98a-427b-af35-b560495ffe01)
 
