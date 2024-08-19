@@ -67,7 +67,7 @@ The right sidebar allows you to access additional information about your design 
 
 ![Zight 2024-7-27 at 11 06 43 PM](https://github.com/user-attachments/assets/6c353573-ac8c-49c9-b021-cd3db1bc3644)
 
-To view or edit the properties of a layer like its position on the canvas, layout, colour, text properties, or effects in the right sidebar, follow these steps:
+To view or edit the properties of a layer like its position on the canvas, layout, colour, text properties, or effects in the right sidebar,
 
 1. Select the layer
 1. Carry out the desired action on the layer
