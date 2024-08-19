@@ -124,4 +124,4 @@ In the popup menu, you can invite other collaborators to the design file by ente
 # Conclusion
 Figma is a design tool that makes creating and collaborating on projects easy. Its user-friendly interface allows users to bring their ideas to life, while its collaboration features ensure that teams can work together seamlessly, no matter where they are. Figma’s cloud-based system means you can access your design files from anywhere, making it convenient for busy professionals. 
 
-Whether you’re designing websites, apps, or graphics, Figma can help you simplify your design process and improve team communication.
+Whether you’re designing websites, mobile applications, or graphics, Figma can help you simplify your design process and improve team communication.
