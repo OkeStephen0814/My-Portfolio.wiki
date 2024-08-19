@@ -67,7 +67,10 @@ The right sidebar allows you to access additional information about your design 
 
 ![Zight 2024-7-27 at 11 06 43 PM](https://github.com/user-attachments/assets/6c353573-ac8c-49c9-b021-cd3db1bc3644)
 
-You can view and edit the properties of any layer like its position on the canvas, layout, colour, text properties, or effects like shadows in the right sidebar by selecting it.
+To view or edit the properties of a layer like its position on the canvas, layout, colour, text properties, or effects in the right sidebar, follow these steps:
+
+1. Select the layer
+1. Carry out the desired action on the layer
 
 ![Zight 2024-7-28 at 8 01 49 PM](https://github.com/user-attachments/assets/818a2a64-166b-424e-8fad-c4d0f227daa5)
 
@@ -114,7 +117,7 @@ To share your design file for collaboration, click the share button in the top r
 
 ![Zight 2024-7-30 at 5 25 40 PM](https://github.com/user-attachments/assets/9faba12d-c95a-4ed7-ad59-b5057883a1fa)
 
-In the popup menu, you can invite other collaborators to the design file by entering their email addresses or names. You can also share the link to the design file by copying it and sending it to the collaborator. You can also set each collaborator's permission level, such as _**"can view"**_ or _**can edit**_.
+In the popup menu, you can invite other collaborators to the design file by entering their email addresses or names. You can also share the link to the design file by copying it and sending it to the collaborator. You can also set each collaborator's permission level, such as _**"can view"**_ or _**"can edit"**_.
 
 ![Zight 2024-7-30 at 5 52 09 PM](https://github.com/user-attachments/assets/4a8d3e24-0367-4601-a016-b4f25199e9ce)
 
