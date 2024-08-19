@@ -15,7 +15,7 @@ After reading this guide, you'll know how to create a table in Google Docs using
 
     ![Zight 2024-3-27 at 8 10 16 PM](https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/c19b26d2-37ad-41d2-a7d6-ba752918cc8b)
 
-1. In the pop-up window, click the _**"Table"**_ icon.
+1. In the pop-up window, click the _**"Table"**_ option.
 1. Hover over the grid, and a grid of cells will appear. Select the number of rows and columns you need.
 
     https://github.com/OkeStephen0814/My-Portfolio/assets/149302318/2ab578f6-2838-41c0-a5a2-be8ad8df85a0
