@@ -16,7 +16,4 @@ Here you will find samples of my work, including infographics, diagrams, and wri
 ## Writing Blog
 * [Hashnode](https://stephen08.hashnode.dev/)
 
-## Contact Info
-* [Okestephen0814@gmail.com](mailto:Okestephen0814@gmail.com)
-* [LinkedIn](https://www.linkedin.com/in/oke-stephen-anuoluwa-01672722a/)
 
