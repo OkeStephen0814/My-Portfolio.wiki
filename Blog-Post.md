@@ -13,5 +13,10 @@ Multiple versions of the same signal are produced to improve the signal-to-noise
 
 * **Multiple-Output:** Refers to multiple antennas at the receiver (e.g., a smartphone or a computer). These antennas can receive and process various data streams together.
 
-[Continue Reading....](https://stephen08.hashnode.dev/the-role-of-mimo-multipleinput-multipleoutput-technology-in-enhancing-5g-network-performance)
+[Continue reading....](https://stephen08.hashnode.dev/the-role-of-mimo-multipleinput-multipleoutput-technology-in-enhancing-5g-network-performance)
+
+# Arithmetic Operators in JavaScript
+In Javascript, arithmetic operators are used to carry out mathematical calculations. The numeric values in an arithmetic operator are called an operand, while the arithmetic operation performed is called the operator.
+
+[Continue reading....](https://stephen08.hashnode.dev/arithmetic-operators-in-javascript)
 
