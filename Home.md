@@ -16,4 +16,13 @@ Here you will find samples of my work, including infographics, diagrams, and wri
 ## Writing Blog
 * [Hashnode](https://stephen08.hashnode.dev/)
 
+## Skills
+* Research
+* Communication
+* Blogging
+* Markdown
+* Collaboration
+* User guide
+* Search engine optimization (SEO) 
+
 
