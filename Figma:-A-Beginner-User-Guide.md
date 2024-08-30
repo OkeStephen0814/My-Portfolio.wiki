@@ -110,6 +110,7 @@ https://github.com/user-attachments/assets/217fcd34-e40f-473b-8d47-0ee6f7e67607
 
 ### Interactions and Animations
 ### Prototype Settings
+A. Select a device, device color and orientation
 ![Frame 6440 (1)](https://github.com/user-attachments/assets/ec29db42-be6d-40a2-b4f0-f88afc258634)
 
 # Collaboration and Sharing
