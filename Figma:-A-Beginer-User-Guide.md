@@ -109,6 +109,7 @@ To create a connection between layers,
 https://github.com/user-attachments/assets/217fcd34-e40f-473b-8d47-0ee6f7e67607
 
 ### Interactions and Animations
+### Prototype Settings
 
 # Collaboration and Sharing
 Collaboration and sharing allow you to publish your design file to the Figma community and collaborate with other Figma users, design teams, clients, and stakeholders.
