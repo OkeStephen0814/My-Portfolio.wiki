@@ -111,7 +111,6 @@ https://github.com/user-attachments/assets/217fcd34-e40f-473b-8d47-0ee6f7e67607
 ### Interactions and Animations
 ### Prototype Settings
 ![Frame 6440 (1)](https://github.com/user-attachments/assets/ec29db42-be6d-40a2-b4f0-f88afc258634)
-![Frame 6440 (2)](https://github.com/user-attachments/assets/3be7fc60-cde0-4923-a4a0-4f97c41eb093)
 
 # Collaboration and Sharing
 Collaboration and sharing allow you to publish your design file to the Figma community and collaborate with other Figma users, design teams, clients, and stakeholders.
