@@ -9,7 +9,7 @@ Here you will find samples of my work, including infographics, diagrams, and wri
 ## Table of Content
 * [A Quick Start Guide: Table Creation in Google Docs](https://github.com/OkeStephen0814/My-Portfolio/wiki/A-Quick-Start-Guide:-Table-Creation-in-Google-Docs)
 * [Blog Post](https://github.com/OkeStephen0814/My-Portfolio/wiki/Blog-Post)
-* [Figma: A Beginer User Guide](https://github.com/OkeStephen0814/My-Portfolio/wiki/Figma:-A-Beginer-User-Guide)
+* [Figma: A Beginner User Guide](https://github.com/OkeStephen0814/My-Portfolio/wiki/Figma:-A-Beginner-User-Guide)
 * [Infographic](https://github.com/OkeStephen0814/My-Portfolio/wiki/Infographic)
 * [Microcopy](https://github.com/OkeStephen0814/My-Portfolio/wiki/MICROCOPY)
 
