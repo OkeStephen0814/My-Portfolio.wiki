@@ -109,6 +109,16 @@ To create a connection between layers,
 https://github.com/user-attachments/assets/217fcd34-e40f-473b-8d47-0ee6f7e67607
 
 ### Interactions and Animations
+1. Connect a layer to another
+1. A pop-up menu appears, add the trigger, action and animation
+
+* Trigger: This is what causes an interaction between layers
+* Action: The interaction that happens when the trigger is activated
+* Animation: This is how the action occurs when it has been triggered 
+
+![Zight 2024-9-15 at 3 08 44 PM](https://github.com/user-attachments/assets/7127b8ca-2c9d-4ab4-93ad-f38f4b480229)
+
+
 ### Prototype Settings
 A. Select a device, device colour and orientation
 
