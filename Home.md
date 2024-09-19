@@ -14,6 +14,7 @@ Here you will find samples of my work, including infographics, diagrams, and wri
 * [Microcopy](https://github.com/OkeStephen0814/My-Portfolio/wiki/MICROCOPY)
 
 ## Writing Blog
+* [Medium](https://medium.com/@okestephen0814)
 * [Hashnode](https://stephen08.hashnode.dev/)
 
 ## Skills
